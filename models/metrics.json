@@ -1,0 +1,18 @@
+{
+  "cv_roc_auc": 0.8496,
+  "test_accuracy": 0.7594,
+  "test_precision": 0.531,
+  "test_recall": 0.8021,
+  "test_f1": 0.639,
+  "test_roc_auc": 0.848,
+  "test_mcc": 0.492,
+  "best_params": {
+    "classifier__subsample": 1.0,
+    "classifier__num_leaves": 15,
+    "classifier__n_estimators": 100,
+    "classifier__min_child_samples": 50,
+    "classifier__max_depth": 5,
+    "classifier__learning_rate": 0.03,
+    "classifier__colsample_bytree": 0.8
+  }
+}

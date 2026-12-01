@@ -1,0 +1,5 @@
+gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,New_Churn_Prob
+Male,Yes,Yes,No,1,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Two year,Yes,Electronic check,95.1,95.1,0.3994
+Male,Yes,Yes,No,1,No,Yes,Fiber optic,No,No,No,No,Yes,Yes,Two year,Yes,Electronic check,95.1,95.1,0.4009
+Male,Yes,Yes,No,1,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,Two year,Yes,Electronic check,95.1,95.1,0.283
+Male,Yes,Yes,No,1,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Two year,Yes,Electronic check,51.61,95.1,0.2932

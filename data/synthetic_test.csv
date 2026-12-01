@@ -1,0 +1,1410 @@
+gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,Churn
+Female,No,Yes,No,72,Yes,Yes,DSL,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,30.84,1447.55,0
+Female,No,Yes,Yes,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),18.4,2377.67,0
+Male,Yes,Yes,No,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),118.75,8684.8,0
+Male,No,Yes,Yes,25,Yes,No,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),57.98,2155.36,0
+Male,No,Yes,No,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Credit card (automatic),118.75,6577.28,0
+Female,No,Yes,Yes,0,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),18.4,1035.5,0
+Female,Yes,Yes,No,0,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,No,Mailed check,40.63,1890.18,1
+Female,No,Yes,No,69,No,No,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),107.81,7297.1,1
+Female,No,Yes,No,63,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,16.45,0
+Female,No,No,No,61,Yes,No phone service,DSL,No,No,No,No,Yes,No,Two year,No,Electronic check,111.39,107.57,1
+Male,No,No,No,66,No,No,DSL,No,No,No,Yes,No,No,Month-to-month,No,Electronic check,57.13,442.18,1
+Female,Yes,Yes,No,0,Yes,Yes,DSL,Yes,No,No,No,No,No,Month-to-month,No,Mailed check,55.59,1276.16,1
+Female,No,No,No,0,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,46.86,681.87,1
+Female,No,No,No,0,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),18.4,1151.11,0
+Male,No,Yes,No,30,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,21.09,329.35,0
+Female,No,No,No,7,Yes,No,Fiber optic,No,No,No,No,No,No internet service,Month-to-month,No,Bank transfer (automatic),18.4,1200.94,0
+Male,No,No,Yes,72,Yes,No,DSL,No,Yes,Yes,No,No,No,Two year,No,Mailed check,118.75,2538.98,1
+Female,No,Yes,No,46,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,No,One year,No,Bank transfer (automatic),107.09,6801.76,0
+Male,No,No,No,63,No,Yes,DSL,Yes,Yes,No,Yes,No,No,Month-to-month,No,Credit card (automatic),45.35,2434.31,0
+Male,No,Yes,No,10,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,46.92,2631.42,0
+Female,No,No,No,72,Yes,Yes,DSL,Yes,Yes,No,Yes,No,No,Month-to-month,No,Credit card (automatic),87.69,1865.43,0
+Female,No,No,No,7,No,No phone service,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,71.31,1423.53,1
+Female,No,No,No,55,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,845.03,0
+Male,No,Yes,Yes,72,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic),118.75,791.33,0
+Male,Yes,Yes,No,25,Yes,No,DSL,No,No,No,Yes,Yes,No,Two year,Yes,Electronic check,82.85,814.14,0
+Female,No,Yes,No,44,Yes,No phone service,DSL,No,No,No,No,No,No internet service,Two year,Yes,Bank transfer (automatic),55.78,6725.42,0
+Female,Yes,No,No,15,Yes,No phone service,DSL,Yes,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,69.56,907.82,1
+Male,No,No,No,10,Yes,No,DSL,No internet service,No internet service,No,No internet service,No,No,One year,Yes,Mailed check,18.4,1822.41,1
+Female,No,No,No,7,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,24.75,0.0,1
+Male,No,Yes,Yes,10,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),21.85,1782.66,0
+Male,No,No,Yes,51,No,No,DSL,Yes,No,No,Yes,No,No,Month-to-month,No,Mailed check,44.59,1640.05,0
+Female,No,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),108.43,8684.8,0
+Male,No,Yes,No,3,Yes,No,DSL,No,Yes,Yes,No,No,Yes,Month-to-month,No,Credit card (automatic),100.22,987.64,0
+Female,Yes,No,No,0,Yes,Yes,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),85.42,1761.24,1
+Male,No,No,No,9,No,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,70.27,0.0,1
+Male,No,Yes,No,72,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,No,Two year,No,Mailed check,101.14,1229.37,0
+Male,No,No,No,8,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,18.4,619.13,0
+Female,No,Yes,No,72,Yes,No phone service,DSL,Yes,Yes,Yes,No,Yes,No,Two year,Yes,Electronic check,118.75,5791.04,0
+Female,No,No,No,19,No,No,DSL,No,No,No,No,Yes,Yes,One year,Yes,Mailed check,45.71,0.0,1
+Male,No,Yes,No,60,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Mailed check,64.79,6141.34,0
+Female,No,Yes,Yes,72,Yes,Yes,DSL,Yes,No,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),25.19,5598.22,0
+Female,No,No,No,9,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,No,Electronic check,52.29,316.84,1
+Female,Yes,No,No,7,Yes,No,DSL,No,No,No,No,No,No internet service,Month-to-month,Yes,Mailed check,18.4,0.0,1
+Male,No,No,No,9,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),25.29,282.87,0
+Female,No,No,No,1,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,18.4,697.98,0
+Male,Yes,No,No,9,No,Yes,DSL,No,No,Yes,No,Yes,Yes,Two year,Yes,Electronic check,81.92,0.0,0
+Male,No,No,No,21,Yes,No phone service,DSL,No,No,No,No,No,No,One year,No,Bank transfer (automatic),28.92,436.49,0
+Female,Yes,Yes,No,62,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Two year,No,Credit card (automatic),98.93,1217.53,0
+Female,No,No,No,0,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,18.4,861.44,0
+Female,No,No,No,15,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,87.5,173.15,1
+Male,Yes,No,No,10,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,31.91,20.32,1
+Female,Yes,No,No,13,Yes,No phone service,DSL,No,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),85.47,1484.01,1
+Female,Yes,Yes,No,27,No,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,76.31,685.0,0
+Female,No,Yes,Yes,60,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),28.26,530.22,0
+Male,No,Yes,Yes,58,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),21.42,2252.82,0
+Male,No,Yes,No,11,Yes,Yes,DSL,No internet service,No,Yes,No internet service,No internet service,No,Month-to-month,Yes,Credit card (automatic),18.4,2053.65,0
+Male,No,Yes,No,15,Yes,Yes,DSL,No,Yes,Yes,No,No,Yes,Two year,Yes,Bank transfer (automatic),36.87,3431.84,0
+Female,No,Yes,No,64,No,No,DSL,Yes,Yes,No,No,No,No,One year,No,Bank transfer (automatic),98.18,4807.54,0
+Female,No,Yes,No,72,No,Yes,DSL,No,Yes,No,No,No,No,Month-to-month,No,Mailed check,22.1,5745.16,0
+Female,No,Yes,No,6,No,Yes,Fiber optic,No,No,No,No,No,No,One year,No,Electronic check,39.53,2623.53,0
+Female,No,No,No,28,Yes,No,No,No internet service,Yes,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,18.4,2304.06,0
+Male,No,Yes,Yes,69,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),27.04,453.16,0
+Female,No,Yes,Yes,64,Yes,No phone service,DSL,Yes,Yes,Yes,Yes,Yes,No,One year,No,Bank transfer (automatic),96.67,2220.89,0
+Male,No,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),86.95,8684.8,0
+Male,No,Yes,No,71,Yes,Yes,No,Yes,No internet service,No internet service,No internet service,No internet service,No,Two year,Yes,Credit card (automatic),20.06,3550.65,0
+Female,Yes,Yes,No,59,No,No,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,No,Electronic check,76.37,6178.18,0
+Female,No,Yes,Yes,60,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,24.16,2463.69,0
+Male,No,No,No,0,Yes,No,DSL,No,Yes,Yes,No,Yes,No,Two year,No,Electronic check,27.81,5193.93,0
+Male,No,No,No,6,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,No,One year,Yes,Mailed check,51.2,679.54,1
+Male,No,Yes,No,0,Yes,Yes,DSL,No,No,No,No,No,No,Two year,Yes,Electronic check,39.66,839.67,1
+Female,No,No,No,8,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,63.95,1250.79,1
+Female,No,No,Yes,9,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,18.4,2000.74,0
+Male,Yes,Yes,No,2,Yes,No phone service,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,18.4,1734.57,1
+Female,No,Yes,No,70,Yes,Yes,DSL,No,No,Yes,Yes,Yes,Yes,Two year,No,Electronic check,118.75,339.31,0
+Male,No,Yes,No,44,Yes,No,DSL,Yes,Yes,Yes,No,No,No,Month-to-month,No,Mailed check,74.28,1433.25,0
+Male,No,No,No,60,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,118.75,678.32,0
+Male,No,No,No,5,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,29.0,0.0,1
+Female,No,Yes,Yes,0,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),18.4,110.78,0
+Female,No,No,No,4,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,18.4,1434.98,0
+Male,No,Yes,No,52,No,No,DSL,Yes,Yes,Yes,Yes,Yes,No,Two year,No,Credit card (automatic),89.33,2235.45,0
+Male,No,Yes,No,61,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,18.4,1093.18,0
+Female,No,No,No,51,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No,No internet service,Month-to-month,No,Mailed check,18.4,0.0,0
+Female,No,Yes,Yes,72,Yes,Yes,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,108.05,2410.29,0
+Female,No,Yes,No,48,Yes,No,DSL,Yes,No,Yes,Yes,Yes,Yes,One year,No,Bank transfer (automatic),100.98,2195.49,0
+Female,No,Yes,Yes,56,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,18.4,2677.99,0
+Female,No,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),104.75,8684.8,0
+Female,No,No,No,24,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Mailed check,88.84,0.0,1
+Female,No,No,No,3,No,No phone service,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,77.31,0.0,1
+Female,Yes,Yes,No,72,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,No,One year,No,Credit card (automatic),118.75,2091.95,0
+Male,No,No,No,42,No,No,DSL,No internet service,Yes,No,No internet service,No,No internet service,Month-to-month,No,Bank transfer (automatic),18.4,3646.42,0
+Female,No,No,No,13,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,18.4,0.0,0
+Female,No,Yes,No,8,Yes,No phone service,DSL,No,No,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic),105.03,164.09,1
+Female,No,Yes,No,64,Yes,No phone service,Fiber optic,No,Yes,No,No,Yes,No,Two year,Yes,Credit card (automatic),82.28,1945.12,0
+Female,No,Yes,No,9,No,No phone service,DSL,No,Yes,No,No,No,No,Month-to-month,No,Electronic check,43.13,8684.8,0
+Male,No,No,No,24,No,No,DSL,No,No,No,No,No,Yes,Two year,No,Bank transfer (automatic),118.75,510.27,0
+Male,Yes,Yes,No,8,Yes,No,DSL,No,No,No,No,Yes,No,Month-to-month,No,Electronic check,55.89,110.82,1
+Female,No,Yes,No,4,Yes,No,DSL,Yes,Yes,No internet service,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,25.8,3604.56,0
+Female,No,No,No,10,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Mailed check,76.52,6566.61,0
+Male,No,Yes,Yes,65,Yes,No phone service,DSL,Yes,Yes,No,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),109.81,1466.46,0
+Female,No,Yes,No,58,Yes,No,DSL,Yes,No internet service,Yes,No,Yes,Yes,Two year,No,Credit card (automatic),79.63,8684.8,0
+Male,Yes,No,No,71,Yes,No phone service,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,108.52,0.0,1
+Male,No,No,No,56,Yes,No,DSL,Yes,No,Yes,No,No,No,Month-to-month,No,Credit card (automatic),69.92,3822.36,0
+Male,No,Yes,Yes,19,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),18.4,1782.2,0
+Female,Yes,Yes,No,3,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),87.64,7935.53,1
+Female,No,Yes,No,55,Yes,No,DSL,Yes,No,No,Yes,No,No,Month-to-month,No,Electronic check,98.98,0.0,0
+Female,No,Yes,No,15,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),18.4,6162.57,0
+Female,Yes,Yes,No,45,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,No,Credit card (automatic),65.84,6849.48,0
+Female,No,No,No,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,0.0,0
+Female,No,Yes,No,0,Yes,Yes,DSL,Yes,Yes,No internet service,No,No,No,One year,Yes,Credit card (automatic),52.4,5379.24,1
+Female,Yes,No,Yes,48,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,41.44,4825.99,0
+Male,No,No,No,9,Yes,No,Fiber optic,Yes,Yes,Yes,No,No internet service,No,Two year,Yes,Bank transfer (automatic),53.26,796.31,0
+Male,No,No,No,25,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,41.07,1974.86,1
+Female,No,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),118.75,8684.8,0
+Female,No,No,No,72,No,Yes,Fiber optic,Yes,Yes,No,No,No,No,One year,No,Credit card (automatic),118.75,1301.61,0
+Male,No,Yes,Yes,30,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,19.64,1381.31,0
+Female,Yes,No,No,0,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,56.45,750.81,0
+Female,No,No,No,72,Yes,No,No,No internet service,No internet service,No internet service,No,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),60.73,337.82,0
+Female,No,No,No,52,No,No,DSL,No,No,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),70.91,4323.97,1
+Male,Yes,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,No,Credit card (automatic),78.09,8097.82,0
+Male,No,No,No,3,No,No phone service,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,18.4,3897.8,1
+Female,No,No,Yes,24,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,22.23,1136.89,0
+Female,No,Yes,No,3,No,Yes,Fiber optic,No,Yes,No,No,No,Yes,One year,Yes,Mailed check,92.56,0.0,1
+Female,No,Yes,No,0,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,517.46,0
+Female,No,No,No,48,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),72.86,943.92,0
+Female,No,No,No,6,No,No,DSL,No,No,No,Yes,No,No,Month-to-month,No,Credit card (automatic),64.89,2796.83,1
+Female,No,Yes,No,72,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,No,Electronic check,118.75,8303.81,0
+Female,No,Yes,Yes,72,Yes,Yes,DSL,No,Yes,Yes,Yes,No,Yes,Two year,No,Credit card (automatic),118.75,7364.46,0
+Male,No,Yes,No,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,18.4,343.01,0
+Female,No,Yes,No,33,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No,One year,No,Mailed check,20.01,2880.93,0
+Male,No,No,No,0,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,48.63,0.0,1
+Female,No,Yes,No,72,Yes,No phone service,DSL,Yes,Yes,No,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),118.75,6897.99,0
+Female,Yes,No,No,0,No,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,No,Mailed check,44.62,370.27,1
+Female,No,No,Yes,49,Yes,Yes,DSL,No,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,69.34,1674.17,1
+Female,Yes,No,No,63,No,No phone service,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,27.99,667.42,0
+Male,Yes,No,No,60,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,45.46,705.93,1
+Female,Yes,Yes,Yes,72,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),118.75,8684.8,0
+Female,Yes,No,No,44,No,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Credit card (automatic),76.46,564.21,1
+Female,No,No,No,11,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,2200.37,0
+Female,Yes,Yes,Yes,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),19.01,3750.52,0
+Female,No,No,No,0,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),18.4,0.0,0
+Female,No,No,Yes,57,Yes,Yes,No,No internet service,Yes,No internet service,Yes,No internet service,No internet service,Two year,No,Mailed check,30.29,385.49,0
+Female,Yes,Yes,No,69,No,Yes,DSL,No,Yes,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),50.09,469.86,1
+Female,Yes,No,No,8,No,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,69.38,0.0,1
+Female,No,Yes,No,68,Yes,No phone service,DSL,Yes,Yes,No,Yes,No,No,One year,No,Electronic check,69.9,5772.93,0
+Male,No,Yes,Yes,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,18.4,1798.29,0
+Female,Yes,No,No,17,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Two year,No,Electronic check,86.48,2033.78,1
+Female,No,No,No,0,No,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,18.4,0.0,1
+Male,Yes,No,No,69,Yes,No,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,51.92,2311.08,1
+Female,Yes,Yes,No,26,No,Yes,DSL,Yes,Yes,Yes,No,Yes,No,Two year,Yes,Bank transfer (automatic),117.38,8684.8,0
+Male,No,Yes,No,72,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Mailed check,118.75,1348.82,0
+Female,No,Yes,No,10,Yes,Yes,Fiber optic,No internet service,Yes,No internet service,Yes,Yes,Yes,One year,No,Credit card (automatic),51.88,8684.8,0
+Female,No,Yes,No,28,Yes,No phone service,Fiber optic,Yes,No,No,No,Yes,Yes,One year,No,Bank transfer (automatic),112.82,1554.94,0
+Female,No,No,No,8,Yes,No phone service,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,18.4,5509.54,1
+Female,No,No,No,1,Yes,Yes,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,18.4,4069.84,0
+Female,No,Yes,No,21,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),18.4,1001.63,0
+Female,No,Yes,Yes,72,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),95.05,8684.8,0
+Male,No,No,No,2,No,No,DSL,No,No,No,No,Yes,No,Month-to-month,No,Electronic check,60.64,7270.07,1
+Female,No,No,No,57,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),18.4,602.39,0
+Female,Yes,Yes,Yes,72,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,No,Two year,No,Mailed check,76.64,6480.65,1
+Female,Yes,No,No,1,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,67.64,341.74,1
+Female,No,No,No,20,No,No,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,No,Mailed check,47.18,4321.25,1
+Female,No,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),97.84,7841.47,0
+Male,No,Yes,No,48,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,18.73,593.88,0
+Female,Yes,No,No,1,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,31.11,3684.32,1
+Female,No,Yes,No,10,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,18.4,2028.09,0
+Male,No,Yes,Yes,47,Yes,Yes,DSL,No,No,No,Yes,Yes,No,Two year,No,Mailed check,56.04,3309.53,0
+Female,No,No,No,4,Yes,No,No,No internet service,No,No,No,No internet service,No,Month-to-month,No,Mailed check,25.25,80.42,0
+Female,No,No,No,64,No,No,DSL,No,No,No,No,No,No,Two year,Yes,Credit card (automatic),76.54,1706.82,0
+Female,No,Yes,Yes,72,Yes,No,DSL,No,Yes,Yes,Yes,Yes,Yes,One year,No,Bank transfer (automatic),72.43,3910.21,0
+Female,Yes,Yes,No,4,Yes,No phone service,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,86.97,0.0,1
+Female,Yes,No,No,72,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,118.75,1144.49,1
+Female,No,No,Yes,0,Yes,No,DSL,No,No,No,No,Yes,No,One year,No,Credit card (automatic),18.4,0.0,0
+Male,No,Yes,Yes,70,Yes,No,No,No internet service,No,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),18.4,1997.26,0
+Female,No,No,No,67,Yes,No,Fiber optic,No,No internet service,No,No,Yes,No,Month-to-month,No,Mailed check,31.64,1050.96,0
+Female,No,No,No,9,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,104.32,0.0,0
+Female,Yes,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic),110.31,8651.46,0
+Female,No,Yes,No,36,Yes,No,DSL,Yes,No,No,Yes,No,Yes,One year,No,Bank transfer (automatic),69.4,1391.71,0
+Female,No,Yes,No,72,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),81.73,1756.33,0
+Male,Yes,Yes,No,42,No,Yes,DSL,Yes,Yes,Yes,No,Yes,No,Two year,Yes,Mailed check,81.15,551.33,0
+Female,No,No,No,8,Yes,No,No,No internet service,No,No,No internet service,No,No,Month-to-month,No,Bank transfer (automatic),21.26,0.0,0
+Female,Yes,No,No,69,No,Yes,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),112.53,5225.14,0
+Female,Yes,No,No,58,No,Yes,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,111.93,0.0,1
+Male,No,No,No,51,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),18.4,1197.79,0
+Female,No,Yes,No,24,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,19.6,1800.27,0
+Male,No,Yes,No,65,Yes,No phone service,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,No,Mailed check,82.32,8684.8,0
+Male,No,Yes,No,44,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,44.42,0.0,1
+Female,No,No,No,7,Yes,No,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,51.54,6448.27,0
+Male,No,Yes,Yes,8,Yes,No,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),69.86,2358.52,0
+Female,No,No,Yes,72,Yes,No,Fiber optic,Yes,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),87.03,0.0,0
+Male,No,Yes,No,72,No,No phone service,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Two year,No,Electronic check,61.67,7015.67,0
+Female,No,Yes,Yes,72,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),93.82,2322.6,0
+Female,No,Yes,No,23,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,18.4,531.07,0
+Female,No,No,No,72,No,No phone service,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,72.81,167.66,0
+Female,No,No,No,64,No,No phone service,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,50.87,0.0,1
+Female,No,No,No,28,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,992.63,0
+Female,No,Yes,No,8,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),28.4,1827.46,0
+Female,No,Yes,No,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),24.78,0.0,0
+Female,No,Yes,No,69,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),18.4,1193.67,0
+Male,No,Yes,Yes,72,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Electronic check,118.75,8684.8,0
+Female,No,Yes,No,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),97.51,8684.8,0
+Female,Yes,Yes,No,15,Yes,No,DSL,Yes,Yes,Yes,No,No,Yes,Two year,No,Bank transfer (automatic),96.27,7736.75,0
+Female,No,Yes,Yes,72,Yes,Yes,No,Yes,Yes,Yes,Yes,No internet service,Yes,Two year,No,Bank transfer (automatic),118.75,8684.8,0
+Female,No,Yes,No,67,Yes,Yes,DSL,Yes,Yes,No,Yes,Yes,Yes,One year,Yes,Credit card (automatic),80.13,0.0,0
+Female,No,Yes,No,59,Yes,No,DSL,No internet service,No,No internet service,No,No internet service,No internet service,Two year,No,Bank transfer (automatic),19.08,293.53,0
+Male,No,Yes,Yes,72,Yes,Yes,DSL,No internet service,Yes,Yes,Yes,No,Yes,One year,No,Mailed check,29.76,8684.8,0
+Female,Yes,No,Yes,6,No,Yes,DSL,Yes,No,No,No,No,Yes,Month-to-month,No,Mailed check,74.6,0.0,0
+Male,No,Yes,No,72,Yes,No,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,No,Credit card (automatic),118.75,1231.75,1
+Female,No,No,No,10,No,No phone service,Fiber optic,No,Yes,No,No,No,Yes,One year,No,Electronic check,118.75,1303.49,0
+Male,No,Yes,Yes,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),25.61,2183.94,0
+Female,No,No,No,49,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,18.4,129.33,0
+Female,No,No,No,9,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,55.91,709.72,0
+Female,No,Yes,Yes,72,Yes,Yes,DSL,Yes,No internet service,Yes,No,No,Yes,Two year,Yes,Electronic check,87.21,2366.48,0
+Male,Yes,Yes,Yes,72,No,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic),91.44,8684.8,0
+Female,No,No,No,18,Yes,No,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,1672.14,0
+Female,No,No,No,8,No,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,104.15,27.39,1
+Male,No,Yes,No,72,Yes,No phone service,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),83.31,6855.61,0
+Male,No,No,No,11,No,No,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Electronic check,49.89,446.06,1
+Male,Yes,No,No,5,Yes,No,Fiber optic,Yes,Yes,No,No,No,No,Two year,Yes,Electronic check,66.05,1458.84,0
+Female,Yes,Yes,No,60,No,Yes,DSL,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic),68.2,2274.59,0
+Male,Yes,No,No,0,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,46.03,0.0,1
+Male,No,No,No,0,No,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,18.4,7562.1,1
+Female,No,Yes,Yes,18,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,20.92,1952.76,0
+Female,No,Yes,Yes,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),18.4,2218.86,0
+Female,No,No,No,0,No,No,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,No,Electronic check,55.46,5848.37,1
+Female,Yes,Yes,No,1,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,Yes,Mailed check,33.57,2615.25,1
+Female,No,Yes,No,18,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),27.75,1352.37,0
+Female,Yes,Yes,No,72,No,Yes,DSL,Yes,Yes,No,No,Yes,No,One year,No,Electronic check,118.75,542.98,0
+Female,Yes,Yes,No,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),118.75,8684.8,0
+Female,Yes,No,No,2,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,18.4,122.0,1
+Female,No,Yes,No,64,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,0.0,0
+Female,No,No,No,24,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,18.4,296.57,0
+Female,No,No,No,37,Yes,No,DSL,Yes,No,Yes,No,No internet service,No,Month-to-month,No,Electronic check,18.4,890.63,1
+Male,No,Yes,No,55,No,No phone service,DSL,Yes,Yes,No,No,Yes,Yes,One year,Yes,Mailed check,111.85,192.44,1
+Female,Yes,Yes,Yes,72,Yes,No phone service,DSL,No,Yes,No,Yes,No,Yes,Two year,No,Bank transfer (automatic),118.75,394.69,0
+Female,Yes,No,No,24,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,94.77,0.0,1
+Male,No,No,No,64,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,26.72,0.0,0
+Female,No,Yes,No,72,No,Yes,DSL,No,Yes,No,No,Yes,Yes,One year,Yes,Electronic check,44.87,1986.35,0
+Male,No,No,No,8,Yes,No,DSL,Yes,No,No,No,Yes,No,Month-to-month,No,Mailed check,77.63,751.28,0
+Male,No,No,No,72,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,118.75,1602.08,1
+Female,No,Yes,No,60,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,18.4,3233.55,0
+Male,No,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),91.21,2361.31,0
+Female,Yes,Yes,No,6,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),101.34,8684.8,0
+Female,Yes,No,No,42,Yes,No,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,18.4,3908.35,1
+Female,No,Yes,No,72,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Electronic check,61.02,5837.3,0
+Female,Yes,Yes,Yes,72,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),118.75,8684.8,0
+Female,Yes,Yes,Yes,2,No,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,79.16,2143.52,0
+Female,Yes,Yes,Yes,46,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Bank transfer (automatic),103.68,2080.56,0
+Female,No,Yes,No,48,Yes,No phone service,DSL,Yes,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),96.5,1568.05,0
+Male,No,Yes,No,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),118.75,6810.44,0
+Female,No,No,No,55,Yes,No,No,No internet service,No,No,Yes,No,No,One year,No,Bank transfer (automatic),30.08,2418.71,0
+Female,No,Yes,No,63,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,78.76,1064.08,1
+Female,Yes,No,No,20,No,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,One year,Yes,Electronic check,59.83,0.0,0
+Female,No,Yes,Yes,63,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),118.75,5614.45,0
+Female,No,Yes,Yes,54,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),20.95,2996.1,0
+Female,No,Yes,Yes,43,Yes,No,No,No,No,No internet service,No,No internet service,No,One year,No,Mailed check,118.21,670.96,0
+Female,No,No,Yes,62,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),18.4,222.31,0
+Male,Yes,No,No,55,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,90.92,1033.88,1
+Female,Yes,No,No,40,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,32.55,0.31,1
+Female,No,No,Yes,72,Yes,No phone service,No,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),84.75,5730.43,0
+Male,No,No,No,5,No,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,65.18,0.0,1
+Female,No,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Two year,No,Bank transfer (automatic),118.75,6965.05,0
+Female,No,Yes,No,62,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,19.54,1192.35,0
+Male,No,No,No,8,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Credit card (automatic),24.33,0.0,1
+Female,No,No,No,4,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,100.36,47.88,1
+Female,No,No,Yes,72,Yes,Yes,DSL,Yes,No,No,No,No,No,Month-to-month,No,Mailed check,79.02,2362.12,0
+Male,No,Yes,No,72,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic),118.75,0.0,0
+Male,No,No,No,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Credit card (automatic),110.44,822.19,0
+Female,No,Yes,No,72,No,No,Fiber optic,No,No,No,Yes,No,No,Month-to-month,No,Electronic check,92.15,1679.78,1
+Female,No,Yes,No,13,Yes,No phone service,DSL,No,No,No,Yes,No,No,Two year,Yes,Credit card (automatic),51.07,8684.8,0
+Female,No,No,No,11,No,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,116.6,4631.63,1
+Female,No,Yes,No,6,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,77.43,0.0,1
+Male,No,No,No,23,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),18.4,916.55,1
+Female,Yes,No,No,11,No,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,84.31,78.15,1
+Male,No,No,No,1,Yes,No,DSL,No,No,No,No,No,No,One year,No,Mailed check,47.18,753.41,0
+Female,Yes,Yes,No,71,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),56.99,8684.8,0
+Female,Yes,Yes,No,69,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,No,One year,No,Bank transfer (automatic),52.18,6400.83,0
+Female,Yes,No,No,5,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,42.32,1657.5,1
+Female,Yes,Yes,No,72,Yes,No phone service,Fiber optic,Yes,Yes,No,Yes,Yes,No,One year,Yes,Electronic check,30.46,5881.26,1
+Male,Yes,No,No,4,No,No phone service,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,18.4,0.0,1
+Male,No,No,No,0,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,18.4,0.0,1
+Female,No,No,No,6,No,No phone service,DSL,No,No,No,Yes,No,No,Month-to-month,Yes,Electronic check,81.78,170.21,1
+Female,No,No,No,10,Yes,Yes,Fiber optic,No,No,Yes,Yes,No internet service,Yes,Month-to-month,No,Credit card (automatic),118.75,0.0,0
+Female,No,No,No,32,Yes,No,DSL,No,No,No,No,No internet service,Yes,One year,No,Mailed check,18.4,0.0,1
+Female,No,Yes,Yes,72,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check,105.57,1531.2,1
+Female,Yes,Yes,No,0,No,Yes,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),80.94,123.84,1
+Female,No,Yes,No,72,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Credit card (automatic),104.07,1196.72,0
+Male,No,No,No,1,Yes,No phone service,DSL,No,No,Yes,Yes,No,No,Two year,Yes,Electronic check,39.15,2450.54,0
+Male,No,Yes,No,64,Yes,Yes,DSL,No,Yes,No,No,Yes,No,Month-to-month,No,Electronic check,58.58,401.06,0
+Female,No,No,Yes,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),29.29,1760.68,0
+Female,No,Yes,No,51,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),18.4,3995.81,0
+Female,No,No,No,43,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),25.36,350.7,0
+Male,Yes,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),94.9,8684.8,0
+Male,No,No,Yes,53,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,730.15,0
+Female,No,Yes,No,65,Yes,No,DSL,Yes,No,Yes,No,Yes,No,Two year,Yes,Electronic check,59.66,2348.39,0
+Female,No,No,No,28,Yes,No,DSL,No,No,No,No,Yes,Yes,Month-to-month,No,Mailed check,67.39,4803.28,1
+Male,No,No,No,2,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,45.45,0.0,1
+Female,No,No,No,72,Yes,Yes,No,No internet service,No,Yes,Yes,No,No,Month-to-month,No,Electronic check,51.31,1970.48,1
+Male,No,Yes,No,72,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,No,One year,Yes,Electronic check,55.56,6206.33,0
+Female,No,No,No,5,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),87.58,2130.2,0
+Male,No,No,No,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,18.4,1083.53,0
+Female,Yes,No,No,10,No,No,DSL,No,No,No,No,Yes,No,Month-to-month,No,Electronic check,100.45,12.04,1
+Female,Yes,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),118.75,8684.8,0
+Male,No,Yes,Yes,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,18.4,2653.68,0
+Male,Yes,Yes,No,72,No,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Credit card (automatic),118.75,8684.8,0
+Male,Yes,Yes,No,70,Yes,No,Fiber optic,No internet service,No internet service,No internet service,No internet service,No,No internet service,Two year,No,Electronic check,40.14,1712.09,0
+Male,No,Yes,No,30,No,Yes,No,No internet service,No,No internet service,No,No internet service,No internet service,Month-to-month,Yes,Mailed check,54.77,103.48,0
+Female,Yes,No,No,35,Yes,No,DSL,No,No,No internet service,No,No,No,One year,No,Bank transfer (automatic),66.27,283.03,1
+Female,No,No,No,43,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,663.33,0
+Female,No,No,Yes,33,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No,Month-to-month,No,Mailed check,24.98,0.0,1
+Female,Yes,Yes,No,37,Yes,No,DSL,Yes,Yes,No,No,No,No,Month-to-month,No,Mailed check,104.12,6367.86,0
+Female,No,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,No,Electronic check,108.23,5910.68,0
+Male,No,No,No,9,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),38.68,0.0,1
+Female,No,No,No,22,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,1544.73,0
+Male,No,No,No,63,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),18.4,1074.44,0
+Female,Yes,No,No,2,No,No,DSL,No,Yes,No,Yes,No,No,Month-to-month,No,Electronic check,82.55,0.0,1
+Male,No,Yes,Yes,65,Yes,No,DSL,No,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),118.75,8684.8,0
+Male,No,No,No,32,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Credit card (automatic),60.2,5682.49,1
+Male,No,Yes,Yes,72,No,No,DSL,Yes,Yes,Yes,Yes,No,No,Two year,No,Electronic check,95.53,8684.8,0
+Male,No,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),118.75,8684.8,0
+Male,Yes,Yes,No,72,No,Yes,DSL,Yes,Yes,No,No,No,Yes,Two year,Yes,Electronic check,118.75,8684.8,0
+Female,Yes,No,No,6,No,No phone service,DSL,Yes,No,No,No,No,Yes,Month-to-month,No,Mailed check,106.66,0.0,1
+Female,No,Yes,No,56,Yes,Yes,No,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),118.75,1332.27,0
+Male,No,No,No,2,Yes,No,DSL,No,No,No,Yes,No,No,Month-to-month,No,Mailed check,18.4,2437.87,0
+Female,Yes,Yes,No,68,Yes,Yes,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),96.06,4158.64,0
+Female,Yes,Yes,No,22,Yes,No,DSL,No,No,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic),118.75,4078.6,0
+Female,No,Yes,No,64,Yes,No,No,No internet service,No internet service,No internet service,No internet service,Yes,No internet service,One year,No,Credit card (automatic),23.4,624.5,0
+Female,Yes,No,No,9,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Mailed check,102.49,1049.2,1
+Male,No,No,No,0,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,40.17,401.41,1
+Female,No,Yes,No,47,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,24.3,1905.76,1
+Female,No,No,No,7,Yes,Yes,No,No internet service,No internet service,No,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),27.22,621.74,0
+Female,Yes,No,No,10,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),73.83,3542.41,1
+Female,No,Yes,Yes,59,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,18.4,1343.95,0
+Female,No,Yes,No,8,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),18.4,500.4,0
+Male,No,No,No,72,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,74.42,2886.47,0
+Male,No,No,No,26,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,118.75,101.88,1
+Female,No,No,No,1,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,107.95,0.0,1
+Male,No,No,No,20,Yes,Yes,DSL,No,No,No,Yes,No,No,Month-to-month,No,Mailed check,110.66,1552.2,0
+Female,No,Yes,Yes,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),18.4,2192.17,0
+Male,Yes,No,No,0,No,No phone service,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,41.55,1369.63,1
+Male,No,Yes,No,71,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,No,Two year,Yes,Mailed check,44.77,2389.83,0
+Male,No,No,No,72,Yes,Yes,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,74.77,1816.03,1
+Female,No,No,No,27,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,No,Mailed check,81.8,0.0,0
+Male,No,No,No,72,Yes,No,DSL,Yes,Yes,Yes,No internet service,No,No,Month-to-month,No,Mailed check,46.05,1082.69,0
+Female,Yes,No,No,46,Yes,No,DSL,No,No,No,No,No,Yes,Month-to-month,No,Electronic check,96.94,1391.66,1
+Female,No,No,No,20,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,18.4,914.37,1
+Female,No,Yes,No,51,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,79.36,257.87,0
+Male,No,No,No,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,2132.98,0
+Female,Yes,Yes,Yes,72,No,Yes,No,Yes,Yes,Yes,Yes,Yes,No,One year,Yes,Bank transfer (automatic),115.68,8684.8,0
+Male,No,No,No,41,Yes,No,DSL,No internet service,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),29.65,876.34,1
+Male,No,Yes,No,71,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),18.4,3780.85,0
+Female,No,No,Yes,49,Yes,No,No,No,No,No,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),53.38,1599.99,1
+Male,No,No,No,72,Yes,Yes,DSL,Yes,No,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,55.58,5828.47,0
+Male,No,No,No,10,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,64.24,792.3,0
+Male,Yes,No,No,2,Yes,Yes,DSL,No,No,No,No,Yes,No,One year,No,Mailed check,72.65,291.02,0
+Female,Yes,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),118.75,8684.8,0
+Male,No,Yes,No,0,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),18.4,3874.96,1
+Female,No,No,No,72,Yes,Yes,DSL,Yes,Yes,No,Yes,No,No,Two year,Yes,Credit card (automatic),118.75,4041.16,0
+Female,No,Yes,No,72,Yes,Yes,DSL,No,Yes,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic),118.75,8684.8,1
+Female,No,Yes,No,54,Yes,Yes,DSL,No,No,No internet service,Yes,No internet service,No,One year,No,Bank transfer (automatic),23.14,1737.23,0
+Female,No,Yes,No,0,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),18.4,44.33,0
+Female,Yes,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),118.75,5363.39,0
+Female,No,Yes,No,72,Yes,No,DSL,Yes,Yes,No,No,Yes,Yes,Two year,No,Bank transfer (automatic),81.68,4034.46,0
+Female,No,No,No,54,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),25.23,912.5,0
+Female,No,Yes,No,19,Yes,No,DSL,No,Yes,Yes,No,No,No,Two year,Yes,Credit card (automatic),77.45,6128.93,0
+Female,No,No,No,2,No,No,DSL,No,No,No,Yes,No,Yes,One year,Yes,Mailed check,43.59,935.92,0
+Female,No,Yes,Yes,19,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),18.4,2097.04,0
+Female,No,No,Yes,60,Yes,No,No,No internet service,No internet service,Yes,No,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),71.16,1081.29,0
+Female,Yes,No,No,48,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,31.53,6776.47,1
+Female,No,No,No,29,Yes,No,DSL,No,Yes,No,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,67.68,2000.85,0
+Male,No,No,No,6,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,63.43,1638.17,1
+Male,No,No,No,68,Yes,Yes,Fiber optic,No internet service,No internet service,No internet service,No,No internet service,No internet service,One year,No,Mailed check,22.13,442.14,0
+Female,No,Yes,No,62,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),23.99,2698.9,0
+Female,No,No,No,72,Yes,No,DSL,No,No internet service,No internet service,No internet service,Yes,Yes,One year,No,Bank transfer (automatic),39.41,2321.02,0
+Female,No,No,No,1,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,18.4,1542.39,0
+Female,No,Yes,No,42,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),18.4,0.0,0
+Female,No,Yes,No,37,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),18.4,754.41,0
+Female,No,No,No,10,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),20.73,0.0,0
+Male,Yes,Yes,No,72,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Two year,Yes,Credit card (automatic),59.17,629.13,0
+Female,No,Yes,No,9,Yes,Yes,DSL,Yes,No internet service,Yes,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),96.59,494.44,0
+Female,No,No,No,18,Yes,No phone service,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,No,Electronic check,90.3,1860.24,1
+Male,No,Yes,No,72,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),65.69,849.72,1
+Female,Yes,Yes,No,72,No,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),111.81,8684.8,0
+Female,No,No,Yes,66,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,57.82,5961.19,1
+Female,No,Yes,Yes,0,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,18.4,864.34,0
+Male,No,Yes,No,59,Yes,No phone service,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,86.52,1977.28,0
+Male,No,Yes,No,63,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Two year,Yes,Bank transfer (automatic),115.87,1072.63,0
+Female,Yes,No,No,4,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,69.54,801.38,1
+Female,Yes,Yes,No,72,No,Yes,DSL,No,Yes,No,No,No,No,One year,Yes,Electronic check,118.75,4834.53,1
+Female,Yes,No,No,4,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,60.77,0.0,1
+Female,No,Yes,No,72,Yes,No,DSL,No,No,No,No,No,No,Two year,No,Mailed check,112.64,8684.8,0
+Female,No,Yes,No,72,Yes,Yes,DSL,Yes,No,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic),63.78,7209.67,1
+Female,Yes,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),113.97,7051.07,0
+Male,Yes,No,No,0,No,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Credit card (automatic),18.4,0.0,1
+Male,No,Yes,Yes,72,No,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Two year,Yes,Bank transfer (automatic),118.75,4490.77,0
+Female,No,Yes,No,34,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Credit card (automatic),84.63,964.45,0
+Male,Yes,No,No,9,Yes,No,DSL,No,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,70.12,6497.85,0
+Female,No,No,No,66,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),33.92,8684.8,0
+Male,No,Yes,Yes,56,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),100.53,3756.44,0
+Male,No,Yes,No,58,Yes,No,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),118.75,7150.98,0
+Female,Yes,Yes,No,35,No,No,Fiber optic,No,No,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic),112.16,2355.97,1
+Male,No,Yes,No,24,Yes,No,Fiber optic,No internet service,No internet service,No internet service,No,No internet service,No,One year,No,Mailed check,18.4,1766.51,0
+Male,No,Yes,No,50,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),31.93,7697.83,0
+Male,No,Yes,No,26,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,1880.43,0
+Female,Yes,Yes,No,72,No,Yes,Fiber optic,Yes,Yes,No,No,Yes,No,Two year,Yes,Credit card (automatic),118.05,7947.96,1
+Male,No,No,No,34,No,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,43.26,0.0,1
+Male,Yes,No,No,8,Yes,No,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Yes,Electronic check,107.87,0.0,1
+Female,No,No,No,61,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,No,Credit card (automatic),49.08,5308.82,1
+Female,No,Yes,No,48,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),112.49,645.9,0
+Female,No,Yes,No,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,25.47,5864.8,0
+Female,No,No,Yes,72,Yes,No,DSL,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),19.5,2165.13,0
+Female,No,No,No,6,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,44.12,1449.22,0
+Male,No,No,No,72,No,No,DSL,Yes,No,Yes,No,Yes,Yes,Two year,No,Bank transfer (automatic),111.41,6944.01,0
+Male,No,No,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Credit card (automatic),118.75,2252.72,0
+Male,No,Yes,No,38,Yes,No,DSL,No,No,No,No,No,No,One year,No,Mailed check,79.69,4624.53,0
+Female,Yes,No,No,6,No,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,102.73,0.0,1
+Male,Yes,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),118.5,8684.8,0
+Male,No,No,No,47,Yes,No phone service,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,74.79,565.7,1
+Female,No,No,No,72,Yes,No phone service,DSL,No,No,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),100.56,967.86,1
+Female,No,Yes,No,20,No,Yes,DSL,No,Yes,Yes,No,No,No,Month-to-month,Yes,Electronic check,66.9,0.0,0
+Female,No,Yes,No,9,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,98.48,8080.32,0
+Male,No,Yes,No,55,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),60.79,1650.89,0
+Male,No,No,No,47,Yes,No,DSL,Yes,Yes,No,No,No internet service,No,Month-to-month,No,Mailed check,25.01,0.0,1
+Female,Yes,No,No,0,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,63.47,0.0,1
+Female,No,Yes,No,60,Yes,No phone service,Fiber optic,Yes,No,Yes,Yes,No,No,One year,Yes,Bank transfer (automatic),116.37,7952.77,0
+Male,No,Yes,Yes,72,Yes,No,DSL,Yes,No,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),93.44,8684.8,0
+Male,No,No,No,10,No,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,69.73,0.0,1
+Female,No,Yes,Yes,68,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,One year,No,Credit card (automatic),88.05,3966.78,0
+Female,No,No,Yes,35,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,No,Two year,No,Electronic check,71.42,5426.48,0
+Female,Yes,Yes,No,45,Yes,No,DSL,Yes,No,Yes,Yes,No,No,One year,No,Electronic check,93.76,1362.57,0
+Female,Yes,Yes,Yes,72,No,No phone service,DSL,Yes,No,Yes,No,Yes,Yes,Two year,No,Mailed check,115.85,5334.48,1
+Male,No,Yes,Yes,5,Yes,No,DSL,Yes,No,Yes,Yes,No internet service,Yes,Two year,No,Mailed check,18.4,0.0,0
+Female,No,No,No,0,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,18.4,3529.25,1
+Female,No,Yes,No,72,Yes,No phone service,Fiber optic,No,No,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),109.12,519.0,0
+Female,No,No,No,10,Yes,No,No,No internet service,No internet service,No internet service,No,No,No internet service,Month-to-month,No,Bank transfer (automatic),63.27,46.8,0
+Male,No,Yes,No,72,Yes,Yes,DSL,Yes,Yes,Yes,No,No internet service,No internet service,Two year,No,Bank transfer (automatic),80.61,7926.5,0
+Male,No,Yes,Yes,72,No,Yes,DSL,Yes,Yes,No,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),46.71,2107.55,0
+Male,No,No,No,55,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,21.66,349.08,0
+Male,Yes,No,No,7,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,116.2,203.6,1
+Male,Yes,No,No,60,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,96.75,285.69,1
+Female,Yes,No,No,72,Yes,No phone service,Fiber optic,Yes,No,No,Yes,No,Yes,Month-to-month,No,Electronic check,45.66,281.12,1
+Female,Yes,No,No,66,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,No,Electronic check,114.81,427.43,1
+Male,No,No,No,25,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,28.21,297.05,0
+Female,Yes,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,No,Two year,No,Bank transfer (automatic),118.75,7020.84,0
+Female,No,No,No,67,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,19.38,2066.01,0
+Male,No,No,No,64,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,18.4,273.81,0
+Male,No,Yes,No,57,Yes,No,DSL,No,No internet service,No,No,Yes,No internet service,Month-to-month,Yes,Mailed check,47.71,1536.55,1
+Female,Yes,No,No,3,No,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Mailed check,18.4,35.86,0
+Female,No,Yes,No,34,Yes,No,DSL,No internet service,Yes,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),18.4,630.44,0
+Male,Yes,Yes,No,58,Yes,No phone service,DSL,No,Yes,No,No,No,No,Month-to-month,No,Electronic check,111.25,2597.07,1
+Female,No,Yes,Yes,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),27.09,3053.82,0
+Male,No,Yes,Yes,70,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),18.4,1542.74,0
+Male,No,Yes,Yes,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),30.86,3811.88,0
+Male,No,No,No,45,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,18.4,0.0,1
+Female,No,No,No,6,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,18.4,0.0,0
+Male,Yes,Yes,No,20,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,One year,No,Credit card (automatic),99.79,4357.45,0
+Female,No,Yes,Yes,53,Yes,Yes,DSL,Yes,Yes,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),105.44,8684.8,0
+Female,Yes,No,No,4,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,No,Mailed check,40.31,329.29,1
+Female,No,Yes,Yes,65,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),118.75,6425.54,0
+Male,Yes,No,No,44,No,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Mailed check,48.54,0.0,1
+Female,No,Yes,No,11,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,28.07,1423.69,0
+Male,No,No,No,0,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,No,Electronic check,20.08,456.31,0
+Female,No,Yes,No,46,Yes,No,DSL,No,No,No,No internet service,No internet service,No,Month-to-month,No,Bank transfer (automatic),66.16,1918.49,0
+Male,No,No,Yes,8,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,103.9,427.78,1
+Female,No,No,No,30,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,21.51,0.0,0
+Female,No,Yes,Yes,30,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,18.4,2297.78,0
+Female,No,No,No,1,Yes,No,DSL,No,Yes,No,No,No,Yes,One year,No,Mailed check,66.07,0.0,0
+Female,No,No,No,72,Yes,Yes,DSL,No internet service,No internet service,No internet service,No,Yes,No internet service,Month-to-month,No,Mailed check,80.92,1112.55,0
+Female,No,No,No,49,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),26.64,0.0,0
+Male,No,Yes,No,72,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,No,Electronic check,45.38,1762.22,0
+Male,No,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,No internet service,Yes,No internet service,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),118.75,3921.3,0
+Female,Yes,No,No,9,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,52.59,371.9,1
+Male,No,Yes,No,3,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),72.53,8684.8,0
+Female,No,No,No,0,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,27.23,522.4,1
+Male,No,No,No,19,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Credit card (automatic),116.83,1624.83,1
+Male,Yes,No,No,0,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,18.4,169.21,1
+Male,No,Yes,No,72,Yes,Yes,DSL,No,No,No,No,No,Yes,Two year,No,Bank transfer (automatic),118.75,1390.63,0
+Female,No,Yes,Yes,52,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),118.75,8684.8,0
+Female,Yes,No,No,64,Yes,No,Fiber optic,No,No,No,No,No,No,Two year,No,Electronic check,47.22,1.93,1
+Female,No,No,No,0,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Mailed check,18.4,102.95,1
+Male,Yes,No,No,26,No,No,DSL,No,Yes,No,No,No,Yes,One year,No,Bank transfer (automatic),41.16,6441.25,1
+Female,Yes,No,No,0,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,27.5,0.0,1
+Male,No,No,No,18,Yes,No phone service,Fiber optic,No,No,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),76.28,745.67,1
+Female,No,Yes,No,72,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),118.75,8684.8,0
+Female,No,Yes,Yes,46,Yes,No,DSL,No,No,Yes,No,No,No,Month-to-month,No,Credit card (automatic),70.44,843.13,0
+Female,No,Yes,No,8,Yes,No,DSL,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,19.12,1288.32,0
+Female,No,No,No,52,No,No,Fiber optic,No,Yes,No,No,Yes,Yes,Two year,No,Bank transfer (automatic),84.65,7537.71,1
+Male,No,Yes,Yes,72,Yes,Yes,No,Yes,Yes,No internet service,Yes,No internet service,No internet service,Month-to-month,No,Credit card (automatic),118.75,2110.78,0
+Female,Yes,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,One year,No,Electronic check,111.78,5906.94,0
+Female,Yes,No,No,0,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,24.77,123.97,1
+Male,No,Yes,No,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,18.4,1559.56,0
+Male,No,Yes,No,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),111.64,5776.76,0
+Female,No,No,No,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,No,No,One year,No,Bank transfer (automatic),118.75,5106.16,0
+Female,No,Yes,No,72,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),112.27,8684.8,0
+Female,Yes,Yes,Yes,70,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),87.14,7957.48,0
+Female,Yes,Yes,No,72,No,No,DSL,Yes,No,No,No,No,Yes,One year,Yes,Credit card (automatic),118.75,1478.88,0
+Female,No,No,No,1,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,18.4,0.0,0
+Male,No,Yes,No,72,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,Yes,One year,No,Mailed check,115.6,5371.14,0
+Female,No,No,No,11,Yes,No,DSL,Yes,No,No,Yes,No,Yes,Month-to-month,No,Electronic check,61.57,3954.31,1
+Female,No,No,No,72,No,Yes,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,No,Mailed check,103.58,2221.45,0
+Female,No,No,Yes,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),18.4,2370.38,0
+Male,No,Yes,No,72,Yes,No,DSL,No,Yes,Yes,No,No,Yes,One year,No,Electronic check,107.98,2046.1,0
+Male,No,Yes,No,26,Yes,No,DSL,No,No,No,Yes,No,No,Month-to-month,No,Electronic check,61.58,4941.73,1
+Female,No,Yes,No,72,Yes,No,DSL,Yes,Yes,Yes,No,Yes,Yes,One year,No,Credit card (automatic),100.69,5433.55,0
+Female,No,No,No,43,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),18.4,0.0,0
+Female,No,Yes,No,19,Yes,No phone service,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,56.83,449.39,1
+Male,No,Yes,No,8,Yes,No,No,Yes,No internet service,No internet service,No internet service,No internet service,Yes,Month-to-month,No,Mailed check,93.57,0.0,0
+Female,No,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,No,No,One year,No,Bank transfer (automatic),99.97,6322.24,0
+Female,No,No,No,10,Yes,No,Fiber optic,No,No internet service,No,No internet service,No internet service,No,Month-to-month,No,Credit card (automatic),95.03,2025.47,1
+Female,No,No,No,7,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,18.4,1640.77,0
+Male,Yes,Yes,No,45,No,No,Fiber optic,No,No,No,Yes,No,No,Two year,Yes,Electronic check,95.52,4225.95,1
+Male,No,Yes,No,48,Yes,Yes,DSL,No,No,No,Yes,No,No,Two year,Yes,Electronic check,97.41,2030.85,0
+Male,No,Yes,No,7,Yes,Yes,DSL,No,Yes,Yes,Yes,No,Yes,Two year,No,Bank transfer (automatic),79.43,8684.8,0
+Female,No,No,No,41,No,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,73.25,4300.45,1
+Female,No,Yes,No,68,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,2214.91,0
+Female,No,Yes,No,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,29.07,2062.24,0
+Male,Yes,No,No,41,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,100.98,0.0,1
+Female,No,Yes,No,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,No internet service,Two year,No,Bank transfer (automatic),75.5,7164.71,0
+Female,No,No,No,25,No,No,DSL,No internet service,No,No,No,No internet service,No internet service,Month-to-month,No,Mailed check,45.28,0.0,0
+Male,No,No,No,33,Yes,No,No,No,No,No internet service,No,No internet service,No,Month-to-month,No,Credit card (automatic),27.49,944.24,1
+Female,No,Yes,Yes,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,24.4,2043.84,0
+Female,No,No,No,9,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,36.81,4545.88,1
+Female,No,Yes,Yes,61,No,No phone service,Fiber optic,Yes,No,No,Yes,Yes,No,Two year,No,Electronic check,71.12,5031.28,0
+Male,No,No,No,3,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,63.19,0.0,1
+Female,Yes,No,No,0,Yes,No,DSL,No internet service,No,No,No internet service,No,No,Month-to-month,No,Mailed check,18.4,0.0,1
+Male,No,Yes,Yes,51,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,Yes,Two year,No,Bank transfer (automatic),23.91,1364.88,0
+Male,No,No,No,72,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,74.4,32.86,1
+Female,No,No,No,32,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No,No internet service,Month-to-month,No,Mailed check,18.4,0.0,0
+Female,No,Yes,No,72,Yes,No,DSL,No,Yes,No,No,No internet service,No internet service,Month-to-month,No,Electronic check,18.4,1465.12,1
+Male,Yes,No,No,72,Yes,No phone service,DSL,No,No,No,No,Yes,No,One year,No,Bank transfer (automatic),95.44,2494.48,1
+Female,No,Yes,No,57,No,No,DSL,No,No internet service,No,Yes,No,No internet service,Month-to-month,No,Credit card (automatic),18.4,1607.79,0
+Female,No,No,No,72,Yes,No phone service,DSL,No internet service,No,No,No,No internet service,No,One year,Yes,Credit card (automatic),18.68,7273.0,0
+Female,No,Yes,Yes,11,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),18.4,2328.05,0
+Female,No,Yes,Yes,26,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,32.25,0.0,0
+Female,No,Yes,No,28,No,Yes,DSL,No,Yes,Yes,No,Yes,No,Two year,No,Credit card (automatic),67.93,8684.8,0
+Female,No,No,Yes,48,No,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,No,Electronic check,77.07,2504.88,1
+Female,No,Yes,No,72,Yes,No phone service,DSL,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,109.5,2048.92,0
+Female,No,No,No,27,Yes,No,DSL,No,Yes,Yes,No,Yes,No,Month-to-month,No,Mailed check,27.93,3004.04,0
+Female,No,No,No,37,Yes,No,DSL,No,No,No,Yes,No,No,Month-to-month,No,Mailed check,40.67,311.08,1
+Female,No,No,No,0,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,69.55,0.0,1
+Male,Yes,Yes,No,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Electronic check,118.75,387.3,0
+Female,No,Yes,No,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),118.75,8684.8,0
+Female,No,Yes,Yes,72,Yes,Yes,DSL,Yes,No internet service,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),109.38,1954.59,0
+Female,Yes,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,118.75,2264.93,1
+Female,No,Yes,Yes,52,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),19.32,1810.73,0
+Male,Yes,No,Yes,37,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,90.08,507.16,1
+Female,No,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),118.57,8684.8,0
+Male,No,No,No,26,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),18.4,1362.9,0
+Female,No,Yes,Yes,0,No,Yes,DSL,Yes,Yes,No,Yes,Yes,Yes,Two year,No,Electronic check,114.99,0.0,0
+Female,Yes,No,No,3,Yes,No phone service,Fiber optic,No,No,No,Yes,Yes,No,Two year,Yes,Electronic check,46.06,2400.4,1
+Male,No,No,No,4,Yes,No,No,No internet service,No internet service,No,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,411.77,0
+Female,No,No,No,0,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,64.44,0.0,1
+Female,No,No,No,0,Yes,No,Fiber optic,Yes,No,No,No,No,No,One year,Yes,Mailed check,61.06,4460.86,1
+Male,No,No,No,0,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,18.4,0.0,1
+Female,No,No,No,59,Yes,No,No,No,No internet service,No internet service,No internet service,No,No internet service,Month-to-month,No,Bank transfer (automatic),21.89,2037.77,1
+Female,Yes,Yes,Yes,72,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,104.64,1979.78,0
+Female,Yes,No,No,6,Yes,No,DSL,No,No,Yes,No,No,No,Month-to-month,No,Electronic check,46.41,5553.65,0
+Female,No,No,No,72,No,Yes,DSL,No internet service,No internet service,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),18.4,714.8,0
+Female,No,No,No,11,Yes,No phone service,DSL,No,No,Yes,Yes,No,Yes,Two year,No,Mailed check,118.75,1970.66,1
+Male,Yes,Yes,No,18,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,One year,No,Bank transfer (automatic),48.7,6304.09,1
+Female,No,Yes,Yes,4,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),18.4,1440.86,0
+Female,No,Yes,No,72,Yes,Yes,DSL,No internet service,Yes,Yes,No,No,No,Month-to-month,No,Mailed check,95.94,1786.36,0
+Male,No,Yes,No,68,Yes,No,DSL,No,No internet service,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,57.66,1607.5,0
+Male,No,Yes,No,64,Yes,No,DSL,Yes,Yes,No,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),118.75,610.59,0
+Male,No,Yes,No,72,Yes,No,DSL,No,No,No,No internet service,No,No internet service,Month-to-month,Yes,Credit card (automatic),18.4,1899.63,0
+Male,No,No,No,72,No,No phone service,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,118.75,0.0,1
+Female,Yes,No,No,0,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,18.4,1205.0,0
+Female,No,Yes,No,41,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,20.5,665.71,0
+Female,Yes,Yes,Yes,71,No,No phone service,Fiber optic,Yes,Yes,No,Yes,No,Yes,Two year,No,Credit card (automatic),108.89,48.28,0
+Female,Yes,Yes,No,72,Yes,No phone service,DSL,Yes,Yes,Yes,No,Yes,No,Two year,Yes,Credit card (automatic),101.12,0.0,0
+Female,Yes,Yes,No,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),118.75,4017.56,0
+Female,No,No,No,0,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Mailed check,39.29,775.92,1
+Male,Yes,Yes,No,6,No,Yes,DSL,Yes,Yes,Yes,No,Yes,No,Two year,Yes,Credit card (automatic),88.43,2815.46,0
+Male,No,Yes,No,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),18.4,2973.87,0
+Male,No,Yes,Yes,10,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,25.21,2237.1,0
+Female,Yes,Yes,Yes,53,Yes,No,Fiber optic,Yes,Yes,No internet service,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),18.41,7783.61,0
+Female,No,No,No,10,Yes,No,DSL,No internet service,No internet service,No internet service,Yes,No internet service,No internet service,Month-to-month,Yes,Mailed check,94.01,29.35,1
+Female,No,Yes,Yes,57,Yes,Yes,DSL,No,Yes,Yes,No,Yes,Yes,Two year,No,Bank transfer (automatic),88.27,7204.86,0
+Male,No,Yes,No,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),18.4,0.0,0
+Female,No,Yes,No,72,No,Yes,Fiber optic,Yes,Yes,Yes,No,No,Yes,Two year,Yes,Electronic check,118.75,8684.8,0
+Female,No,Yes,No,72,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),90.92,8684.8,0
+Female,No,No,No,22,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),18.4,1532.2,0
+Female,No,No,No,2,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Credit card (automatic),18.4,3947.71,1
+Male,No,Yes,No,46,Yes,Yes,DSL,No internet service,Yes,No,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),71.0,5713.03,0
+Female,No,No,Yes,20,No,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,1287.15,0
+Female,No,Yes,No,14,Yes,No,DSL,Yes,No,No internet service,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),69.95,640.49,0
+Female,Yes,No,No,15,Yes,Yes,DSL,No,Yes,Yes,No,Yes,No,One year,Yes,Bank transfer (automatic),112.41,2116.43,1
+Male,No,No,No,61,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,23.82,3167.2,0
+Female,No,Yes,Yes,62,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),18.4,1023.07,0
+Female,No,Yes,Yes,68,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Credit card (automatic),83.13,2206.79,0
+Female,No,Yes,Yes,52,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,22.52,672.6,0
+Female,No,No,No,8,Yes,No,DSL,No,No,No,No,Yes,No,Month-to-month,No,Electronic check,89.03,1132.24,1
+Female,No,Yes,No,17,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),19.39,1152.53,0
+Male,No,Yes,No,72,No,Yes,DSL,No,Yes,Yes,Yes,Yes,Yes,Two year,No,Electronic check,106.36,4852.48,0
+Female,No,Yes,Yes,72,Yes,Yes,No,No internet service,No,No,Yes,Yes,Yes,Two year,No,Credit card (automatic),51.89,2029.1,1
+Male,Yes,Yes,No,22,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Two year,Yes,Electronic check,93.83,8015.32,0
+Male,No,No,No,71,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),18.44,1670.96,0
+Female,No,No,No,0,Yes,No phone service,DSL,No,Yes,No,Yes,No,No,Month-to-month,No,Mailed check,82.23,56.81,1
+Female,No,Yes,No,70,Yes,Yes,DSL,No,No,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),75.41,8684.8,0
+Male,No,Yes,Yes,56,Yes,Yes,DSL,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,84.96,6968.51,0
+Female,No,Yes,No,9,Yes,Yes,Fiber optic,Yes,Yes,Yes,No internet service,Yes,No internet service,Two year,No,Credit card (automatic),31.51,4448.42,0
+Male,Yes,Yes,Yes,72,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,One year,Yes,Electronic check,89.13,2161.27,0
+Male,No,Yes,Yes,60,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,25.12,767.48,0
+Female,No,Yes,Yes,65,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,21.59,519.49,0
+Female,Yes,No,No,0,No,No,DSL,No,Yes,No,No,No,No,Month-to-month,No,Mailed check,50.81,0.0,1
+Female,No,No,No,4,Yes,No,DSL,Yes,Yes,Yes,Yes,No,No,Month-to-month,No,Credit card (automatic),66.54,786.43,0
+Male,No,Yes,Yes,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),29.02,2342.4,0
+Female,No,No,No,1,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,18.4,0.0,1
+Female,Yes,No,No,68,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Electronic check,85.55,2934.24,0
+Male,Yes,No,No,7,Yes,No phone service,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Mailed check,87.05,0.0,0
+Male,Yes,Yes,Yes,9,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),45.78,8684.8,0
+Female,Yes,Yes,No,72,No,Yes,DSL,Yes,Yes,No,Yes,No,No,Two year,No,Bank transfer (automatic),88.96,3504.5,0
+Male,Yes,Yes,No,22,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,Yes,One year,No,Electronic check,118.75,8252.73,1
+Male,Yes,No,No,47,No,No phone service,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,97.29,1267.36,1
+Female,No,Yes,Yes,41,No,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,One year,No,Electronic check,91.37,6678.01,0
+Male,Yes,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),118.75,8684.8,0
+Female,No,No,Yes,72,No,No,DSL,Yes,Yes,No,Yes,No,Yes,One year,Yes,Credit card (automatic),100.02,811.86,0
+Female,No,No,No,9,No,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,28.42,1092.96,0
+Female,Yes,No,No,72,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,Two year,No,Mailed check,90.26,1942.78,0
+Female,No,No,No,5,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),18.4,836.23,0
+Male,No,Yes,No,10,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),18.4,765.8,0
+Female,No,Yes,Yes,52,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic),118.75,4863.47,1
+Female,Yes,No,No,65,Yes,No,Fiber optic,No,No,No,No,No,No,Two year,Yes,Mailed check,80.43,5719.77,1
+Female,No,No,No,58,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,94.04,2430.59,1
+Female,Yes,No,No,23,No,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),74.14,498.16,1
+Female,No,Yes,No,72,Yes,No phone service,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),118.75,8684.8,0
+Female,Yes,No,No,6,Yes,No phone service,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,No,Mailed check,108.88,0.0,0
+Female,No,Yes,No,8,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),18.4,94.0,1
+Female,No,Yes,No,50,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),18.4,1721.38,0
+Male,Yes,No,No,36,Yes,No phone service,DSL,Yes,Yes,Yes,No,Yes,Yes,One year,No,Electronic check,65.27,1648.77,0
+Female,No,Yes,No,61,No,No phone service,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Mailed check,84.63,1468.11,0
+Male,No,No,No,72,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,One year,Yes,Mailed check,98.71,8597.4,0
+Female,Yes,No,No,0,Yes,No phone service,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,50.46,791.57,1
+Male,No,No,No,4,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,90.13,0.0,1
+Female,No,No,No,56,No,Yes,DSL,No,Yes,Yes,No,No,No,Two year,No,Mailed check,112.23,533.72,1
+Female,Yes,No,No,57,Yes,Yes,DSL,No,No,Yes,Yes,No,No,One year,Yes,Mailed check,107.42,5216.27,0
+Female,No,Yes,No,72,Yes,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,1323.92,1
+Male,No,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),108.86,7306.43,0
+Male,No,Yes,No,40,Yes,No,DSL,No,No internet service,No internet service,No internet service,No internet service,No,Month-to-month,No,Electronic check,82.67,146.85,0
+Female,No,Yes,No,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),29.18,702.91,0
+Female,No,No,No,72,Yes,Yes,DSL,Yes,Yes,No,Yes,Yes,Yes,Two year,No,Mailed check,110.04,8684.8,0
+Female,No,Yes,No,10,Yes,No,DSL,No,Yes,Yes,Yes,No,Yes,Two year,Yes,Electronic check,110.33,2273.06,1
+Male,No,Yes,No,63,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,81.86,89.16,1
+Female,No,Yes,No,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),116.34,8684.8,0
+Male,No,Yes,Yes,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,0.0,0
+Female,No,No,No,59,Yes,No phone service,Fiber optic,No,No,Yes,No,No,Yes,Two year,No,Electronic check,94.06,2026.0,0
+Female,No,Yes,Yes,9,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,30.79,336.09,0
+Female,No,Yes,Yes,12,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),18.4,619.36,0
+Female,No,Yes,Yes,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),26.38,861.21,0
+Female,Yes,No,No,0,No,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,56.48,3510.63,1
+Female,No,Yes,No,71,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,No,Electronic check,48.16,6416.21,0
+Female,No,Yes,Yes,72,Yes,Yes,No,No internet service,Yes,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,27.93,2106.65,0
+Female,Yes,No,No,5,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,43.14,0.0,1
+Male,No,Yes,Yes,69,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),18.4,487.82,0
+Male,Yes,Yes,No,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),118.75,7296.89,0
+Male,Yes,Yes,No,72,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Electronic check,109.25,2039.78,0
+Female,No,No,No,2,Yes,No phone service,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,18.4,1437.45,0
+Female,No,Yes,No,9,No,No,DSL,No,No,No,No,No,No,Two year,No,Mailed check,58.3,190.61,1
+Female,Yes,Yes,No,3,Yes,Yes,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Electronic check,80.04,1299.38,1
+Male,No,Yes,Yes,72,No,Yes,Fiber optic,No,No,Yes,Yes,No,Yes,Two year,No,Bank transfer (automatic),90.53,1394.67,0
+Male,No,No,No,0,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,47.29,17.3,1
+Female,No,Yes,No,72,Yes,Yes,DSL,Yes,No,No,Yes,Yes,Yes,One year,Yes,Electronic check,57.67,103.04,0
+Female,No,No,No,72,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,74.78,8636.25,0
+Female,Yes,Yes,No,1,Yes,No,DSL,Yes,Yes,Yes,Yes,No,Yes,Two year,No,Bank transfer (automatic),116.74,1007.93,0
+Male,No,No,No,7,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,65.12,0.0,1
+Female,No,Yes,No,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),18.4,2350.28,0
+Female,Yes,Yes,No,72,Yes,No phone service,DSL,No,Yes,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),19.91,7922.32,1
+Male,No,No,No,72,Yes,No phone service,DSL,No,No,No,No,No internet service,Yes,Month-to-month,Yes,Mailed check,118.75,283.7,0
+Male,No,No,No,68,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),49.98,0.0,0
+Female,Yes,No,No,72,No,No,DSL,Yes,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,98.15,8684.8,1
+Male,No,Yes,No,27,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,94.98,1076.12,1
+Female,No,No,No,6,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,0.0,1
+Male,Yes,Yes,No,59,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,Two year,No,Credit card (automatic),96.81,8684.8,0
+Female,Yes,No,No,5,No,No phone service,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,62.08,66.68,1
+Male,No,Yes,No,19,Yes,No,DSL,No internet service,Yes,No internet service,Yes,No internet service,No internet service,Two year,No,Mailed check,18.4,2319.04,0
+Male,No,Yes,No,6,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),30.45,0.0,1
+Female,No,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),118.75,8684.8,0
+Female,Yes,No,No,3,No,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),40.36,0.0,0
+Female,No,No,No,6,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,47.71,835.31,1
+Male,No,Yes,No,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Two year,No,Electronic check,114.33,3386.28,0
+Female,Yes,Yes,No,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Credit card (automatic),109.44,6349.32,0
+Female,No,Yes,No,72,No,Yes,Fiber optic,No,Yes,Yes,Yes,No,No,Month-to-month,No,Electronic check,51.39,7367.21,1
+Male,No,Yes,No,34,Yes,Yes,DSL,No internet service,No internet service,No,Yes,Yes,Yes,One year,Yes,Credit card (automatic),26.04,1840.07,0
+Male,No,Yes,No,66,Yes,Yes,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,72.42,3672.64,1
+Female,Yes,Yes,Yes,16,Yes,Yes,DSL,Yes,No,No,No,No,Yes,One year,Yes,Electronic check,73.72,656.29,0
+Male,Yes,No,No,48,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,108.66,171.1,1
+Female,No,No,No,40,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,23.52,308.77,0
+Female,Yes,No,No,9,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,51.63,7014.43,1
+Female,No,Yes,No,64,No,No,No,No,No internet service,No internet service,No internet service,No,No internet service,Month-to-month,No,Credit card (automatic),27.42,1365.27,0
+Female,No,No,No,22,Yes,No,DSL,No internet service,No,Yes,No,No,No,Month-to-month,No,Mailed check,18.4,395.8,0
+Female,No,No,No,9,No,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),32.96,406.85,1
+Male,Yes,Yes,No,25,Yes,No,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,No,Electronic check,118.75,5009.14,0
+Male,No,No,No,66,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,22.26,3030.71,1
+Female,No,Yes,No,70,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,18.4,0.0,0
+Female,No,Yes,No,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),118.75,8684.8,0
+Female,No,No,No,4,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,18.4,0.0,1
+Female,No,Yes,No,56,Yes,No,DSL,No,No internet service,No,No,No,No,Month-to-month,No,Bank transfer (automatic),108.75,0.0,1
+Female,No,Yes,No,29,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,No,One year,Yes,Credit card (automatic),95.27,3775.6,0
+Male,No,No,No,72,Yes,No,DSL,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,33.01,8684.8,0
+Female,No,Yes,No,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),118.75,6442.53,0
+Male,No,Yes,No,67,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),118.75,7767.78,0
+Female,No,No,No,72,Yes,No,DSL,No,No,No,Yes,No,Yes,One year,No,Bank transfer (automatic),63.34,2918.59,1
+Male,Yes,No,No,10,Yes,No,Fiber optic,Yes,No,No,Yes,No,No,Month-to-month,No,Mailed check,89.72,1142.73,1
+Female,No,No,No,31,Yes,No phone service,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,18.4,321.12,1
+Female,No,Yes,No,9,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,453.13,0
+Female,No,Yes,Yes,72,Yes,Yes,No,No internet service,No internet service,Yes,Yes,No internet service,No internet service,One year,No,Bank transfer (automatic),28.19,2195.02,0
+Female,Yes,No,No,0,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,59.0,0.0,0
+Female,No,Yes,No,0,Yes,No,No,No internet service,No internet service,No internet service,No,No internet service,No,Two year,No,Mailed check,57.32,2271.61,0
+Male,No,Yes,No,0,No,No,Fiber optic,No,Yes,No,No,Yes,No,One year,Yes,Mailed check,68.67,9.83,1
+Male,Yes,No,No,9,Yes,Yes,DSL,No,Yes,No,No,No,No,Month-to-month,No,Mailed check,77.73,416.74,1
+Female,No,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,No internet service,Yes,Yes,Yes,Two year,No,Credit card (automatic),23.89,2024.23,0
+Female,No,Yes,Yes,70,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),93.82,2359.07,0
+Female,Yes,No,No,72,No,Yes,DSL,No,No,Yes,Yes,Yes,No,Two year,Yes,Electronic check,74.78,1833.8,0
+Female,No,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),118.75,8684.8,0
+Female,No,No,No,34,No,No,Fiber optic,No,No,No,Yes,No,No,Month-to-month,No,Electronic check,49.83,4221.99,1
+Female,No,Yes,No,19,Yes,No,DSL,Yes,Yes,No,Yes,No,Yes,Month-to-month,No,Mailed check,82.02,2161.9,0
+Female,No,No,No,6,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,64.19,7178.37,0
+Female,No,No,No,9,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,0.0,0
+Male,No,No,No,70,Yes,No,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Electronic check,118.75,1061.39,0
+Female,No,Yes,Yes,72,No,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),118.75,8549.88,0
+Male,No,No,No,37,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,18.4,0.0,0
+Female,No,No,No,20,No,No,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,25.13,0.0,0
+Female,No,No,No,36,Yes,No,DSL,Yes,Yes,No,No,No,No,Month-to-month,Yes,Credit card (automatic),96.51,2320.35,0
+Female,No,Yes,No,67,No,No phone service,DSL,Yes,Yes,No,No,No,Yes,Two year,Yes,Bank transfer (automatic),42.63,1355.99,0
+Female,No,No,No,0,Yes,No,DSL,No,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,18.4,511.19,0
+Female,No,No,Yes,3,No,No,Fiber optic,No,Yes,No,No,No,No,One year,No,Bank transfer (automatic),88.34,1333.82,0
+Female,No,No,No,72,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,No,Electronic check,93.63,0.0,0
+Female,No,No,Yes,28,Yes,No phone service,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Mailed check,102.91,630.36,1
+Female,No,No,Yes,65,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),19.47,1465.29,0
+Male,Yes,No,No,23,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,56.22,166.2,1
+Female,No,No,No,5,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,101.42,0.0,0
+Female,No,No,No,20,Yes,Yes,DSL,No,No,No,Yes,No,No,Month-to-month,No,Electronic check,81.62,4927.11,0
+Female,No,Yes,No,9,No,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,Two year,No,Mailed check,103.71,748.89,0
+Female,Yes,Yes,No,72,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),107.94,4677.72,1
+Female,No,Yes,No,51,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,Yes,Two year,No,Bank transfer (automatic),74.71,625.45,0
+Male,No,Yes,No,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),118.75,1886.15,0
+Female,Yes,Yes,No,4,No,Yes,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,97.25,270.7,1
+Male,Yes,No,No,6,Yes,No,DSL,No,No,Yes,No,No,Yes,One year,Yes,Electronic check,93.47,1559.65,1
+Female,No,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Two year,No,Credit card (automatic),106.94,1659.22,0
+Female,No,No,No,2,Yes,No,DSL,No,No,No,No,No,Yes,Month-to-month,No,Electronic check,18.4,2892.47,1
+Female,No,Yes,No,72,Yes,Yes,DSL,Yes,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),68.49,3997.94,0
+Male,No,No,No,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),21.14,1617.89,0
+Male,Yes,Yes,No,0,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),75.5,8313.82,1
+Female,No,Yes,No,69,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),21.25,1083.35,0
+Female,No,Yes,No,2,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,18.4,1451.67,0
+Female,No,Yes,Yes,35,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Mailed check,118.75,4598.39,0
+Female,No,Yes,Yes,60,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,No,Mailed check,49.76,8684.8,1
+Female,No,No,No,71,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,No,Electronic check,118.75,5409.88,1
+Female,No,Yes,No,72,Yes,Yes,DSL,No internet service,Yes,Yes,No,Yes,Yes,Two year,No,Bank transfer (automatic),55.03,687.43,0
+Male,No,Yes,Yes,72,No,Yes,DSL,No,Yes,No,Yes,Yes,No,Two year,No,Credit card (automatic),20.36,2192.02,0
+Female,No,No,No,8,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),118.75,7812.52,0
+Female,No,No,No,38,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),22.67,185.94,0
+Male,Yes,No,No,0,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,42.38,0.0,1
+Female,No,Yes,No,65,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),19.63,2307.29,0
+Female,Yes,Yes,No,45,Yes,No phone service,Fiber optic,Yes,No,No,Yes,Yes,No,One year,Yes,Credit card (automatic),92.59,6720.1,0
+Female,No,Yes,No,35,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),18.4,816.63,0
+Female,No,No,No,0,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,18.4,0.0,0
+Female,No,No,No,0,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,1038.95,0
+Male,No,No,No,11,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,168.23,1
+Female,No,No,No,9,Yes,No,DSL,No,No,No,No,No internet service,No,Month-to-month,Yes,Mailed check,18.4,0.0,1
+Male,No,Yes,No,22,No,No,DSL,Yes,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,112.2,634.97,0
+Male,No,No,No,72,Yes,No,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,No,Bank transfer (automatic),65.17,3094.45,0
+Female,No,Yes,No,22,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),18.4,108.19,0
+Female,No,No,No,0,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,83.6,0.0,1
+Female,No,No,No,0,No,No phone service,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,55.69,0.0,1
+Male,Yes,No,No,63,No,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,70.58,486.19,1
+Male,No,No,No,6,Yes,No,No,No internet service,No internet service,No internet service,No,No,No internet service,Month-to-month,No,Mailed check,18.4,1866.44,0
+Female,Yes,Yes,Yes,69,No,No phone service,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,No,Electronic check,79.59,1375.12,0
+Female,No,No,No,55,Yes,Yes,Fiber optic,No,No,Yes,No,No,No,One year,No,Electronic check,117.05,5160.69,0
+Female,Yes,No,No,62,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,43.45,5056.35,1
+Female,No,Yes,Yes,48,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),118.75,6869.46,0
+Female,No,Yes,No,58,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,2060.02,0
+Female,Yes,No,No,31,Yes,No,DSL,No,No,No,No,Yes,No,Month-to-month,No,Credit card (automatic),18.4,222.18,1
+Female,Yes,No,No,54,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),95.47,189.36,1
+Male,Yes,Yes,No,72,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,No,Mailed check,112.52,0.0,0
+Female,Yes,Yes,Yes,72,No,Yes,Fiber optic,No,Yes,No,No,No,No,Month-to-month,No,Electronic check,98.55,5170.93,1
+Male,No,No,No,6,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,33.75,0.0,0
+Male,Yes,No,No,56,No,No,DSL,Yes,No,No,No,Yes,No,Month-to-month,No,Mailed check,88.58,2622.36,1
+Male,Yes,Yes,No,48,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,Month-to-month,No,Electronic check,111.93,2959.85,1
+Female,No,No,Yes,62,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,269.61,0
+Male,Yes,No,No,2,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Credit card (automatic),46.35,4649.59,1
+Female,Yes,Yes,No,72,Yes,No phone service,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),114.58,238.23,0
+Male,No,No,No,35,Yes,No,No,No internet service,No internet service,Yes,Yes,No,No,Month-to-month,No,Electronic check,19.2,2200.59,0
+Female,Yes,Yes,No,51,Yes,Yes,DSL,No,No,No,Yes,No,No,Month-to-month,No,Credit card (automatic),97.68,2268.15,1
+Female,No,No,No,0,Yes,No,DSL,No,Yes,No internet service,No,No,No,One year,No,Credit card (automatic),60.94,0.0,1
+Female,No,No,Yes,35,Yes,No,Fiber optic,No internet service,No internet service,No,Yes,No,No,Month-to-month,No,Mailed check,28.73,2224.46,0
+Male,No,Yes,No,10,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),112.17,1107.73,1
+Female,No,Yes,No,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Two year,No,Bank transfer (automatic),118.75,2289.98,0
+Female,No,Yes,Yes,64,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,2312.5,0
+Male,No,No,No,2,Yes,No,No,Yes,No internet service,No,No internet service,No,No internet service,Month-to-month,No,Mailed check,61.2,2156.94,0
+Female,No,Yes,No,49,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic),101.94,457.7,0
+Female,No,No,No,4,No,No,DSL,No,Yes,No,No,No,No,Month-to-month,No,Electronic check,55.28,1667.57,0
+Female,No,No,No,29,No,No phone service,DSL,Yes,Yes,Yes,No,No,Yes,One year,Yes,Mailed check,107.31,3693.77,0
+Female,No,Yes,No,63,Yes,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,18.4,1954.93,0
+Male,No,No,Yes,50,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Electronic check,62.21,4689.47,0
+Male,No,Yes,No,72,Yes,No phone service,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),96.22,8329.48,0
+Male,No,No,No,0,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,18.4,48.33,0
+Male,No,No,No,5,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,90.23,789.1,1
+Male,No,Yes,No,39,Yes,Yes,DSL,No,Yes,No,No,No,No,Month-to-month,No,Mailed check,70.69,104.36,0
+Male,No,No,No,9,No,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),63.41,3893.19,0
+Male,No,Yes,Yes,72,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Two year,No,Credit card (automatic),118.75,2091.19,0
+Female,No,Yes,No,5,Yes,No,DSL,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),19.88,4726.73,1
+Female,No,Yes,Yes,72,Yes,No,DSL,Yes,No internet service,Yes,Yes,Yes,No internet service,Two year,No,Credit card (automatic),18.4,2467.4,0
+Female,Yes,No,No,1,Yes,No phone service,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Mailed check,43.41,0.0,1
+Female,Yes,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),94.7,8684.8,0
+Female,No,Yes,No,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),63.54,2140.82,0
+Female,No,Yes,No,62,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),23.27,658.3,0
+Male,Yes,No,Yes,3,Yes,No,DSL,No,No,Yes,No,No,No,Month-to-month,No,Electronic check,57.7,0.0,1
+Female,Yes,Yes,No,72,No,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,No,Two year,Yes,Mailed check,118.75,0.0,1
+Female,No,Yes,No,72,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),118.75,5467.58,0
+Male,No,Yes,Yes,62,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),26.9,2226.95,0
+Male,No,Yes,No,72,Yes,Yes,DSL,Yes,No internet service,No internet service,Yes,Yes,No internet service,Two year,Yes,Bank transfer (automatic),28.71,2253.8,0
+Female,No,No,No,67,Yes,No phone service,Fiber optic,No,Yes,No,No,Yes,No,One year,No,Electronic check,97.48,401.54,1
+Male,No,No,No,61,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,No,Mailed check,94.2,857.89,0
+Female,No,Yes,No,1,No,No phone service,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,71.45,0.0,1
+Male,Yes,No,No,1,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,65.01,0.0,1
+Female,No,Yes,Yes,71,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),118.75,8684.8,0
+Female,Yes,Yes,Yes,52,Yes,No,DSL,Yes,No,Yes,Yes,No,Yes,Month-to-month,No,Credit card (automatic),53.99,6038.19,0
+Female,No,No,No,5,Yes,No,DSL,No,No,Yes,No,No,No,One year,No,Mailed check,18.4,5975.51,0
+Male,No,Yes,Yes,72,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),118.75,8684.8,0
+Male,No,Yes,Yes,27,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,One year,No,Credit card (automatic),118.75,3267.11,0
+Male,No,No,No,0,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,27.62,0.0,0
+Female,No,Yes,No,11,No,No phone service,DSL,No,No,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic),43.58,6744.27,0
+Female,No,No,No,7,No,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,77.93,4658.46,0
+Female,No,Yes,No,71,Yes,Yes,DSL,No internet service,No internet service,No,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),23.3,1432.94,0
+Female,Yes,No,No,0,No,No phone service,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,29.03,0.0,0
+Male,No,Yes,No,49,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),20.35,0.0,0
+Female,No,Yes,No,72,Yes,Yes,DSL,Yes,Yes,Yes,No,No,Yes,Month-to-month,No,Mailed check,80.57,8017.68,0
+Female,No,Yes,No,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),118.42,7750.84,0
+Female,Yes,No,No,11,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,106.14,227.81,1
+Female,No,Yes,Yes,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,25.42,719.17,0
+Male,No,Yes,No,2,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,24.25,0.0,0
+Female,Yes,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check,100.76,2476.87,0
+Male,No,No,No,5,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,29.52,0.0,1
+Male,No,Yes,No,71,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,No,Bank transfer (automatic),96.04,2136.56,0
+Male,Yes,Yes,No,72,Yes,Yes,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),96.83,2334.79,0
+Male,No,Yes,No,72,No,No phone service,DSL,No,No,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check,118.75,7264.13,0
+Female,No,Yes,No,71,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),105.02,2333.12,0
+Male,No,Yes,Yes,44,No,Yes,DSL,No,Yes,No,Yes,No,Yes,One year,Yes,Mailed check,91.52,247.05,0
+Male,No,Yes,No,8,Yes,No,DSL,No,No,No,No,No,No,Two year,No,Bank transfer (automatic),53.22,0.0,1
+Male,No,Yes,No,72,Yes,No phone service,DSL,No,No,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),118.75,658.8,1
+Male,No,Yes,No,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),31.09,3649.05,0
+Female,No,Yes,No,72,No,Yes,DSL,Yes,Yes,No,No,No,No,Month-to-month,No,Electronic check,58.25,847.33,1
+Male,No,No,No,4,Yes,No,DSL,Yes,No,No internet service,No,No internet service,No,Month-to-month,No,Mailed check,18.4,0.0,0
+Male,No,No,No,72,Yes,No,DSL,No,No,No,No,Yes,No,Month-to-month,No,Electronic check,106.59,409.63,1
+Female,No,Yes,Yes,72,Yes,No,No,Yes,Yes,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,21.8,1570.37,0
+Female,No,No,No,62,Yes,No,No,No,No internet service,No internet service,No,No internet service,No,One year,Yes,Bank transfer (automatic),62.27,767.87,1
+Female,No,Yes,No,59,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),18.46,2140.61,0
+Male,No,Yes,No,72,Yes,Yes,DSL,Yes,No,Yes,Yes,No,Yes,Two year,No,Mailed check,118.75,2359.69,0
+Male,No,Yes,No,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,18.4,1740.02,0
+Male,No,Yes,No,47,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),18.4,795.36,0
+Female,No,Yes,Yes,3,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,37.74,0
+Female,Yes,Yes,No,62,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,No internet service,Two year,No,Bank transfer (automatic),118.75,100.59,0
+Female,No,Yes,No,62,Yes,No phone service,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,No,Mailed check,118.75,0.0,0
+Male,No,Yes,No,72,Yes,Yes,No,No,Yes,Yes,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,83.63,2377.98,1
+Female,No,Yes,No,72,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,18.4,528.46,1
+Female,No,Yes,No,0,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,18.4,1283.32,0
+Female,No,No,No,3,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,55.52,0.0,1
+Female,Yes,Yes,No,20,No,No,DSL,No,No,No,No,No,No,One year,Yes,Mailed check,115.76,0.0,0
+Male,No,Yes,No,8,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),19.28,6332.57,0
+Female,No,Yes,No,70,Yes,No phone service,DSL,No,No,Yes,Yes,Yes,No,Two year,No,Bank transfer (automatic),112.12,4375.0,0
+Female,Yes,No,No,0,Yes,No,Fiber optic,No,No,Yes,No,No,Yes,One year,No,Electronic check,87.87,0.0,1
+Male,No,No,No,8,Yes,No phone service,DSL,No,No,No,No,No,No,Two year,No,Electronic check,84.87,113.33,0
+Female,No,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,No internet service,Two year,Yes,Bank transfer (automatic),77.2,2363.86,0
+Female,Yes,Yes,No,57,No,Yes,Fiber optic,No,No,No,No,Yes,No,One year,Yes,Credit card (automatic),99.94,876.33,0
+Female,No,Yes,No,72,Yes,No phone service,DSL,Yes,Yes,No,No,Yes,Yes,Two year,No,Bank transfer (automatic),53.16,6883.36,1
+Male,No,Yes,No,72,Yes,Yes,DSL,Yes,No,Yes,No,Yes,No,Two year,No,Credit card (automatic),56.39,1919.31,0
+Female,No,Yes,No,29,Yes,No phone service,DSL,No,Yes,No,No,No,No,Month-to-month,No,Electronic check,97.76,445.18,0
+Male,No,Yes,No,4,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,18.4,2618.46,1
+Female,Yes,No,No,49,Yes,No,DSL,No,No,Yes,Yes,Yes,No,One year,Yes,Credit card (automatic),63.0,8684.8,0
+Female,No,No,No,8,Yes,No,DSL,Yes,No,No,No,No,No,Two year,No,Electronic check,118.75,1497.47,0
+Female,No,No,No,72,Yes,No,DSL,Yes,No,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic),50.96,7493.46,0
+Female,No,Yes,Yes,69,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,18.94,62.04,0
+Female,No,No,No,10,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,66.57,1710.65,1
+Male,No,No,No,1,Yes,Yes,Fiber optic,No,No,No,No,No,No,Two year,No,Credit card (automatic),55.89,5110.25,1
+Female,No,Yes,No,7,Yes,No phone service,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),18.4,631.71,0
+Female,Yes,Yes,No,31,No,No phone service,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),18.4,2755.37,0
+Male,No,Yes,No,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),18.4,2280.31,0
+Female,No,No,No,72,No,No,DSL,Yes,No,No,No,Yes,No,One year,Yes,Electronic check,103.12,1919.3,0
+Female,No,Yes,Yes,10,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Credit card (automatic),101.81,1254.21,1
+Female,No,Yes,No,53,Yes,No,DSL,No,No,No,No,Yes,No,Two year,No,Credit card (automatic),44.26,2507.73,0
+Female,No,No,No,72,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,98.02,627.04,1
+Female,No,Yes,No,60,Yes,Yes,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,80.33,5088.78,1
+Female,No,No,No,20,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,27.0,477.03,0
+Female,No,No,No,10,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,58.56,0.0,1
+Male,No,No,No,4,Yes,No,DSL,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),47.88,3989.58,0
+Female,No,Yes,No,56,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),18.75,1660.6,0
+Male,No,No,No,1,Yes,No,DSL,No,No,Yes,No,Yes,Yes,Two year,No,Bank transfer (automatic),88.82,4836.99,0
+Female,Yes,No,No,0,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,47.53,0.0,0
+Female,No,Yes,No,24,No,No,DSL,No,No,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic),39.03,4425.49,0
+Female,No,Yes,No,20,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),18.4,3248.95,0
+Female,No,No,No,4,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,62.76,0.0,1
+Female,No,Yes,No,22,No,Yes,DSL,No,No,Yes,No,Yes,No,Two year,No,Electronic check,48.46,8577.23,0
+Male,No,No,No,72,Yes,No,DSL,No,No,No,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),75.18,1179.95,0
+Female,No,No,No,0,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,Two year,Yes,Bank transfer (automatic),82.09,1214.22,1
+Male,No,Yes,No,72,No,Yes,Fiber optic,No internet service,No internet service,No internet service,No internet service,Yes,No internet service,Two year,Yes,Credit card (automatic),118.19,2216.33,0
+Female,Yes,No,No,0,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,43.49,0.0,1
+Female,Yes,No,No,12,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,61.34,0.0,1
+Female,No,No,No,48,No,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,No,Electronic check,73.85,0.0,1
+Female,No,No,No,3,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,44.73,0.0,0
+Male,No,Yes,Yes,62,Yes,No,DSL,Yes,Yes,Yes,Yes,No internet service,Yes,Two year,Yes,Bank transfer (automatic),64.26,1653.34,0
+Male,No,Yes,No,72,No,No,DSL,Yes,Yes,Yes,Yes,Yes,No,Two year,Yes,Credit card (automatic),97.4,4411.86,0
+Female,Yes,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),118.75,8684.8,0
+Female,No,No,No,11,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,57.17,1957.25,1
+Female,No,No,Yes,72,Yes,No,Fiber optic,No internet service,Yes,No,Yes,Yes,No,Month-to-month,No,Credit card (automatic),60.11,1985.02,1
+Female,No,Yes,No,2,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,0.0,0
+Female,No,No,Yes,36,Yes,No,DSL,Yes,Yes,No,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),106.68,174.14,1
+Female,No,Yes,No,72,Yes,No,DSL,No,No,Yes,Yes,Yes,Yes,Two year,No,Mailed check,118.75,8684.8,0
+Male,No,No,No,60,Yes,No,Fiber optic,No internet service,No,Yes,No,Yes,No,One year,No,Mailed check,109.66,1690.25,0
+Female,No,No,No,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,19.14,2337.83,0
+Female,No,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),118.75,8684.8,0
+Male,No,Yes,No,62,Yes,No,Fiber optic,No internet service,No,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),18.94,0.0,0
+Female,Yes,Yes,No,72,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,Yes,Two year,Yes,Mailed check,118.75,1036.69,0
+Male,Yes,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),113.86,8684.8,0
+Female,No,Yes,No,70,Yes,No phone service,DSL,Yes,No,Yes,Yes,No,Yes,Two year,Yes,Credit card (automatic),37.08,7206.39,0
+Male,No,No,No,11,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Mailed check,108.21,725.68,1
+Female,No,Yes,No,57,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,18.4,1850.51,0
+Female,No,No,No,4,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,54.02,0.0,1
+Male,No,No,No,36,Yes,Yes,DSL,No internet service,No,No,Yes,No,Yes,Two year,Yes,Bank transfer (automatic),81.82,2003.99,0
+Female,No,No,No,53,Yes,No,DSL,No,No,No,Yes,No,No,Month-to-month,No,Electronic check,107.83,640.87,1
+Female,Yes,No,No,63,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,No,Mailed check,18.4,128.89,0
+Male,Yes,No,No,37,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic),56.44,6784.26,0
+Female,No,Yes,No,53,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),87.84,854.37,0
+Female,No,Yes,Yes,72,No,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Two year,Yes,Credit card (automatic),97.57,2273.61,0
+Male,No,Yes,No,72,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,118.75,3265.37,0
+Female,Yes,No,No,0,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,50.63,0.0,1
+Female,No,Yes,No,71,No,No,DSL,No,No,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic),56.03,2278.08,0
+Male,No,Yes,No,62,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),18.4,3445.3,0
+Male,No,No,No,2,No,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Mailed check,62.7,1037.3,1
+Male,Yes,Yes,No,25,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,Two year,No,Credit card (automatic),112.37,7532.69,0
+Female,No,Yes,No,3,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,0.0,0
+Female,Yes,Yes,No,8,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Yes,Mailed check,102.43,8684.8,0
+Female,No,Yes,No,72,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,No,Bank transfer (automatic),67.41,3151.84,1
+Female,No,No,Yes,60,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),43.62,7902.9,0
+Female,No,Yes,Yes,57,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,18.4,605.17,0
+Female,No,Yes,No,67,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,50.0,303.76,0
+Female,No,No,No,7,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,50.21,1105.84,1
+Male,No,No,No,40,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,0.0,0
+Female,No,No,No,52,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,96.26,2958.6,0
+Female,Yes,No,No,6,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,73.35,773.97,1
+Female,No,Yes,No,54,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,Yes,Two year,No,Bank transfer (automatic),118.74,4798.46,0
+Female,No,No,No,9,No,No,DSL,No,No,No,Yes,No,Yes,Month-to-month,No,Electronic check,38.33,2179.8,0
+Male,No,Yes,Yes,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),21.93,1353.89,0
+Male,No,Yes,Yes,72,Yes,Yes,Fiber optic,No internet service,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),85.93,7002.69,0
+Female,No,Yes,No,70,Yes,No phone service,DSL,No,No,Yes,Yes,No,No,Month-to-month,No,Credit card (automatic),53.62,1213.04,1
+Female,No,Yes,No,41,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,83.02,8684.8,0
+Female,No,No,No,54,No,Yes,DSL,No,No,No,Yes,No,No,Month-to-month,No,Bank transfer (automatic),105.83,2722.52,0
+Female,No,Yes,No,49,Yes,No,DSL,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),100.24,831.95,0
+Female,Yes,Yes,No,72,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),116.13,8684.8,0
+Male,No,No,No,0,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,27.92,0.0,1
+Female,No,No,Yes,10,No,No,Fiber optic,Yes,No,No,No,Yes,No,One year,No,Credit card (automatic),44.81,1741.09,0
+Male,No,No,No,8,No,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,86.7,635.78,1
+Female,No,Yes,No,67,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),117.61,3982.57,0
+Female,No,Yes,Yes,72,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,No internet service,One year,No,Credit card (automatic),118.58,7022.9,0
+Female,No,Yes,Yes,9,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,No,One year,Yes,Electronic check,56.57,5149.89,0
+Female,No,No,No,10,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,25.38,203.1,0
+Female,No,Yes,No,72,No,No,DSL,No,Yes,Yes,Yes,No,Yes,Two year,No,Electronic check,109.71,0.0,0
+Female,No,No,No,3,No,Yes,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,No,Electronic check,63.27,1989.09,0
+Male,No,No,No,46,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,103.56,8684.8,1
+Male,No,Yes,No,2,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),18.4,1673.54,0
+Female,Yes,Yes,No,72,Yes,No phone service,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Electronic check,107.3,5021.55,0
+Female,No,Yes,Yes,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),18.4,1734.98,0
+Male,No,Yes,No,20,Yes,No phone service,DSL,Yes,Yes,No,Yes,Yes,Yes,One year,No,Electronic check,104.49,8684.8,0
+Male,Yes,Yes,No,68,No,No,DSL,Yes,Yes,No,No,No,No,Two year,No,Bank transfer (automatic),85.3,6044.81,0
+Female,No,Yes,Yes,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,22.36,1097.84,0
+Female,No,No,No,10,Yes,No,DSL,Yes,Yes,No,No,Yes,Yes,One year,No,Bank transfer (automatic),118.75,2766.12,0
+Female,No,Yes,Yes,72,Yes,Yes,No,Yes,No internet service,No internet service,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),31.94,3120.17,0
+Male,No,Yes,No,12,Yes,No,DSL,No,Yes,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),93.44,5880.86,0
+Male,No,Yes,No,0,Yes,No phone service,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,57.04,0.0,1
+Female,No,No,No,66,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,18.4,0.0,0
+Female,No,Yes,No,72,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Electronic check,116.55,8684.8,0
+Male,Yes,Yes,No,23,No,No phone service,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,88.71,1490.48,1
+Male,No,No,No,27,Yes,No,DSL,No,No,No,Yes,No,No,Month-to-month,No,Electronic check,44.88,5512.19,0
+Female,No,No,No,57,No,No,No,No internet service,No,Yes,Yes,No,No,One year,No,Credit card (automatic),18.93,639.16,0
+Female,Yes,Yes,No,8,No,No,DSL,Yes,No,Yes,Yes,No,Yes,Two year,Yes,Electronic check,68.77,4288.17,0
+Female,No,No,No,4,Yes,No,DSL,No,No,No,No internet service,No,No,Month-to-month,No,Mailed check,41.28,0.0,1
+Female,Yes,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),118.75,8684.8,0
+Female,No,Yes,No,72,Yes,No,DSL,Yes,No,No,Yes,No,No,Two year,Yes,Electronic check,95.88,502.08,1
+Male,No,Yes,No,72,Yes,No,DSL,No,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),68.15,8371.11,1
+Female,Yes,No,No,63,No,No,DSL,No,No,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic),45.39,0.0,1
+Female,Yes,Yes,Yes,11,No,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Two year,Yes,Bank transfer (automatic),118.75,1791.22,0
+Female,No,No,No,67,No,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,54.09,2624.5,1
+Female,No,No,Yes,8,Yes,No phone service,DSL,No,Yes,No,No,Yes,No,One year,Yes,Bank transfer (automatic),108.28,0.0,0
+Female,Yes,No,Yes,65,No,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,111.47,8026.75,1
+Male,No,Yes,No,69,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,No,Two year,Yes,Bank transfer (automatic),118.75,629.18,0
+Female,No,Yes,No,60,Yes,No phone service,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),83.39,294.04,1
+Female,No,No,No,38,Yes,Yes,No,Yes,Yes,No internet service,Yes,No internet service,No,One year,No,Bank transfer (automatic),18.4,2494.8,0
+Female,No,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,One year,No,Credit card (automatic),85.65,3136.22,0
+Female,No,Yes,No,56,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No,Month-to-month,Yes,Mailed check,18.4,2117.13,0
+Female,Yes,No,No,44,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,No,Credit card (automatic),34.25,0.0,0
+Female,No,Yes,No,72,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic),84.31,2439.84,0
+Male,Yes,Yes,No,72,No,No,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Mailed check,62.98,3200.4,1
+Male,Yes,Yes,No,5,No,No phone service,DSL,No,Yes,No,No,No,Yes,Month-to-month,No,Credit card (automatic),78.68,1651.2,1
+Female,Yes,No,No,2,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Credit card (automatic),63.29,1.86,1
+Female,No,Yes,No,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),118.75,1993.78,0
+Female,No,No,No,2,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,74.19,3576.31,0
+Female,No,Yes,No,57,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,2242.32,0
+Female,No,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),118.75,8684.8,0
+Female,No,Yes,No,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),31.86,6692.68,0
+Female,No,Yes,No,72,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,One year,No,Credit card (automatic),108.35,1974.38,0
+Female,No,Yes,Yes,72,No,Yes,DSL,Yes,Yes,No,Yes,No,No,Two year,No,Bank transfer (automatic),110.04,7170.15,0
+Female,No,No,No,0,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,30.4,5297.26,0
+Male,Yes,Yes,No,57,No,No,DSL,No,Yes,No,No,Yes,No,Month-to-month,No,Electronic check,109.71,5131.86,1
+Female,Yes,Yes,No,72,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Electronic check,102.47,4585.46,0
+Male,No,No,No,64,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,84.43,2852.54,1
+Female,No,No,No,0,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,1193.51,1
+Female,No,No,No,52,Yes,No phone service,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,57.99,8037.05,1
+Male,No,Yes,Yes,67,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,23.63,2877.84,0
+Male,No,Yes,Yes,72,Yes,No,Fiber optic,No,Yes,No internet service,Yes,No,No,Two year,Yes,Electronic check,79.2,3948.48,0
+Male,No,Yes,No,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),24.63,662.56,0
+Female,Yes,No,No,72,No,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),104.98,740.22,1
+Female,No,Yes,No,27,Yes,Yes,DSL,No internet service,No,Yes,No internet service,Yes,Yes,Month-to-month,Yes,Credit card (automatic),29.46,7000.77,0
+Female,No,Yes,No,40,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,One year,No,Bank transfer (automatic),85.12,0.0,1
+Male,Yes,No,No,1,No,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,21.07,0.0,1
+Female,Yes,No,No,1,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,81.23,251.11,1
+Female,Yes,No,No,8,Yes,No,DSL,Yes,No,No,No,No,No,One year,Yes,Electronic check,115.81,1418.5,0
+Male,No,Yes,No,43,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),94.53,0.0,0
+Female,No,Yes,No,13,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,No,Credit card (automatic),85.19,0.0,0
+Male,No,No,No,72,Yes,Yes,DSL,No,No,Yes,No,No,Yes,Month-to-month,No,Bank transfer (automatic),83.01,8684.8,0
+Female,Yes,No,No,8,No,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,91.45,0.0,1
+Male,No,Yes,No,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),26.88,340.7,0
+Female,No,No,No,56,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,18.4,952.89,0
+Male,No,No,No,30,No,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Mailed check,97.86,0.0,0
+Female,No,Yes,No,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),22.77,1927.91,0
+Female,No,Yes,No,55,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,28.71,1339.82,0
+Female,No,Yes,No,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),118.75,1926.93,0
+Female,No,Yes,No,72,Yes,No,DSL,Yes,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),102.83,2213.11,0
+Female,No,Yes,Yes,72,Yes,Yes,DSL,Yes,No,No,Yes,Yes,Yes,Two year,No,Mailed check,110.23,1941.5,0
+Male,Yes,No,No,0,No,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Mailed check,51.22,0.0,1
+Male,Yes,No,No,72,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check,86.65,7964.38,0
+Male,No,Yes,Yes,72,Yes,No,No,Yes,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,18.4,2221.42,0
+Male,No,No,No,2,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,43.07,91.2,1
+Male,No,Yes,No,72,Yes,Yes,DSL,No,No,No,No,No,No,Two year,No,Credit card (automatic),47.25,6977.21,1
+Male,No,Yes,No,0,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),18.4,1227.56,0
+Female,No,Yes,No,11,No,No,DSL,Yes,No,No,Yes,Yes,Yes,One year,No,Bank transfer (automatic),109.82,8684.8,1
+Male,No,Yes,No,51,No,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),106.72,8684.8,0
+Male,No,No,No,11,Yes,No,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),114.75,32.01,0
+Male,Yes,No,No,9,No,No phone service,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,77.35,1515.7,1
+Female,No,Yes,No,41,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),21.67,1241.71,0
+Female,No,Yes,Yes,63,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),29.05,2180.28,0
+Male,No,Yes,No,72,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),59.63,6037.47,1
+Male,No,No,No,15,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,26.7,0.0,0
+Male,Yes,No,No,42,Yes,No,DSL,No,No,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),64.39,3586.2,1
+Female,No,No,No,4,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,23.36,0.0,0
+Male,No,Yes,No,63,Yes,Yes,DSL,Yes,No,Yes,No,No,Yes,Two year,Yes,Credit card (automatic),100.76,8684.8,0
+Male,No,Yes,No,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),18.4,419.34,0
+Female,No,No,No,0,No,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,74.45,53.6,1
+Female,No,Yes,No,29,No,No phone service,Fiber optic,Yes,Yes,No,No,No,No,Two year,No,Electronic check,118.75,8684.8,0
+Female,No,No,No,26,No,No,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,71.22,6065.1,1
+Female,No,Yes,No,67,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),82.29,2868.68,0
+Female,No,Yes,No,72,Yes,Yes,DSL,No,Yes,No,Yes,No,No,One year,Yes,Mailed check,98.13,424.26,0
+Female,No,No,No,11,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,20.1,455.01,0
+Female,No,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),118.75,1766.32,0
+Female,Yes,Yes,No,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),118.75,1818.42,0
+Female,Yes,Yes,Yes,72,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,118.75,538.65,1
+Female,No,No,No,8,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),19.64,2589.83,0
+Female,No,Yes,Yes,55,No,Yes,DSL,Yes,Yes,Yes,No,No,No,Month-to-month,No,Credit card (automatic),97.64,1595.42,0
+Male,No,No,Yes,5,Yes,No,No,No internet service,Yes,No internet service,No,No,No,Two year,No,Credit card (automatic),18.4,894.24,1
+Female,Yes,Yes,No,72,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),118.75,7229.44,0
+Male,No,No,No,10,Yes,Yes,DSL,No,No,Yes,No,No,No,Two year,No,Electronic check,67.25,8684.8,1
+Male,No,Yes,No,7,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,No,Electronic check,79.75,1966.16,0
+Female,No,No,No,9,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,18.4,0.0,1
+Female,No,Yes,Yes,11,Yes,No,DSL,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),57.97,1369.46,0
+Male,Yes,No,No,11,No,No,DSL,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,118.75,0.0,1
+Female,No,No,No,16,Yes,No,No,No,No,Yes,Yes,No,No,Month-to-month,Yes,Mailed check,70.52,28.37,0
+Female,Yes,No,No,10,No,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),75.74,2067.5,1
+Female,No,No,Yes,36,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No,No internet service,Two year,No,Bank transfer (automatic),18.4,1473.22,0
+Female,No,Yes,No,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),23.4,1771.49,0
+Female,Yes,Yes,No,50,Yes,Yes,No,No internet service,No internet service,Yes,Yes,Yes,No internet service,Two year,Yes,Credit card (automatic),28.58,0.0,0
+Male,Yes,No,No,26,Yes,No,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),54.9,1449.14,0
+Male,Yes,Yes,No,72,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,No,Electronic check,114.76,7116.96,0
+Female,No,Yes,No,16,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,25.69,0.0,0
+Female,No,No,No,0,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,0.0,1
+Male,No,Yes,No,71,No,No phone service,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,65.12,3285.83,1
+Female,No,No,No,72,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,49.07,334.13,1
+Female,No,Yes,Yes,72,Yes,Yes,DSL,No,Yes,No internet service,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),118.75,8156.5,0
+Female,No,Yes,No,72,Yes,Yes,No,Yes,Yes,Yes,No,No internet service,Yes,Two year,Yes,Bank transfer (automatic),27.98,8684.8,0
+Male,No,Yes,Yes,17,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,18.4,2616.63,0
+Female,No,Yes,Yes,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),19.55,1834.14,0
+Male,No,No,No,5,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,One year,Yes,Electronic check,29.1,1218.08,1
+Female,No,Yes,No,63,Yes,No,Fiber optic,No,No internet service,Yes,Yes,No,No,Month-to-month,Yes,Electronic check,83.34,1748.26,0
+Male,No,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,No,Yes,Yes,Yes,Two year,No,Credit card (automatic),81.54,4027.96,0
+Male,No,Yes,No,61,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,21.75,1133.44,0
+Male,No,No,Yes,5,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Electronic check,62.68,7894.37,1
+Female,No,Yes,Yes,72,Yes,Yes,No,Yes,No,No internet service,Yes,No,No internet service,Month-to-month,No,Mailed check,82.96,2137.91,0
+Female,No,No,No,8,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,100.61,285.14,1
+Female,No,Yes,No,0,Yes,No phone service,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,18.4,1607.86,1
+Female,No,Yes,No,5,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,0.0,0
+Female,No,Yes,No,3,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),18.4,687.7,0
+Female,No,Yes,No,9,Yes,No,DSL,No,Yes,Yes,Yes,No,Yes,Two year,No,Bank transfer (automatic),72.71,251.5,0
+Female,No,No,No,0,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,67.6,27.69,1
+Female,Yes,Yes,No,72,No,No phone service,Fiber optic,Yes,No,No,No,Yes,Yes,Two year,No,Electronic check,55.22,8684.8,0
+Male,No,No,No,17,Yes,No phone service,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,58.61,1651.43,1
+Male,No,Yes,No,72,Yes,Yes,DSL,Yes,Yes,No,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),97.77,843.4,0
+Male,No,Yes,No,68,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,Yes,Mailed check,94.78,125.01,0
+Female,Yes,Yes,No,10,No,No,DSL,No,No,Yes,No,Yes,No,One year,Yes,Mailed check,21.6,1208.22,1
+Female,Yes,Yes,No,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check,104.42,4796.62,0
+Female,No,No,No,59,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,No,Electronic check,114.56,3389.61,1
+Female,No,Yes,No,66,No,No phone service,DSL,Yes,Yes,No,No,No,No,Two year,Yes,Bank transfer (automatic),59.71,5861.22,1
+Male,No,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,No,No,Yes,No,One year,No,Mailed check,100.24,8684.8,0
+Female,Yes,No,No,7,No,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,95.94,0.0,0
+Male,Yes,No,No,6,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,18.4,34.24,1
+Male,No,Yes,No,9,Yes,Yes,DSL,Yes,No,No,No,No,No,Two year,No,Mailed check,69.78,0.0,0
+Female,No,Yes,No,46,Yes,No phone service,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,64.72,7723.4,0
+Male,No,No,No,72,Yes,No,DSL,No,Yes,Yes,Yes,No,No,Month-to-month,No,Bank transfer (automatic),65.14,6829.48,0
+Male,No,Yes,No,3,Yes,No,DSL,Yes,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,87.1,5514.09,1
+Female,No,No,No,10,Yes,No,DSL,No,No,Yes,Yes,No,No,Two year,No,Bank transfer (automatic),100.5,1485.25,0
+Male,No,Yes,Yes,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),24.81,628.86,0
+Male,Yes,Yes,No,10,Yes,Yes,DSL,No,Yes,No,No,No,Yes,Two year,No,Mailed check,118.75,8402.66,0
+Female,No,Yes,Yes,1,No,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,59.83,1774.53,1
+Female,No,Yes,No,72,Yes,Yes,No,Yes,No internet service,Yes,No,Yes,No,Two year,No,Bank transfer (automatic),105.11,7988.73,0
+Female,No,Yes,No,40,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,18.4,2556.17,0
+Female,No,Yes,No,6,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),18.81,2768.03,0
+Female,No,No,No,26,Yes,No phone service,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Mailed check,118.75,714.8,1
+Male,No,No,No,24,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),18.4,1364.09,0
+Female,Yes,Yes,No,72,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,No,Bank transfer (automatic),103.99,2118.83,0
+Male,No,Yes,No,0,Yes,No,No,No,No internet service,Yes,No internet service,No internet service,No,Two year,Yes,Bank transfer (automatic),30.62,1683.34,0
+Male,No,No,No,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),18.4,759.69,0
+Male,No,No,No,2,No,No,DSL,No,No,No,Yes,No,No,Month-to-month,No,Mailed check,108.93,0.0,1
+Male,No,No,No,10,Yes,No,DSL,No,No,No,No,No,No,One year,Yes,Mailed check,71.69,442.62,1
+Male,No,Yes,No,25,Yes,No,DSL,No,No,Yes,No,Yes,No,Month-to-month,No,Electronic check,104.48,5399.45,0
+Female,No,Yes,No,10,Yes,No phone service,Fiber optic,Yes,Yes,No,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),50.88,5632.91,0
+Female,Yes,Yes,No,38,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,No,One year,No,Mailed check,116.11,2419.9,0
+Female,No,Yes,No,72,Yes,Yes,DSL,No,Yes,No,No,No,Yes,Month-to-month,Yes,Mailed check,118.75,5816.17,0
+Male,No,Yes,No,58,No,Yes,DSL,Yes,Yes,No,No,Yes,No,Two year,Yes,Bank transfer (automatic),118.38,5683.24,0
+Female,Yes,Yes,No,62,Yes,No,DSL,No,Yes,No,No,No,Yes,Month-to-month,No,Mailed check,118.75,182.22,0
+Female,Yes,No,No,0,Yes,No,DSL,No,No,No,No,Yes,No,Month-to-month,No,Mailed check,32.46,0.0,1
+Female,No,No,Yes,11,Yes,No phone service,DSL,No,No,Yes,No,No,Yes,Month-to-month,No,Mailed check,101.47,703.41,0
+Male,No,No,No,72,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,No,Electronic check,102.24,5248.61,0
+Female,Yes,Yes,No,72,Yes,No phone service,DSL,Yes,No,No,Yes,Yes,No,Two year,Yes,Credit card (automatic),92.93,3943.16,1
+Female,No,Yes,Yes,67,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,One year,Yes,Credit card (automatic),56.54,2346.11,0
+Female,No,Yes,Yes,72,Yes,Yes,No,No internet service,Yes,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),30.4,8684.8,0
+Male,No,Yes,No,41,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),118.75,6535.59,0
+Male,No,No,No,8,No,No,DSL,No,No,No,No,No,No,One year,No,Mailed check,80.86,1227.02,1
+Female,No,No,No,58,No,No,DSL,Yes,Yes,Yes,No,Yes,No,Two year,No,Credit card (automatic),88.59,1789.23,0
+Female,No,Yes,No,56,No,No,No,No internet service,No internet service,Yes,No internet service,No internet service,No internet service,Two year,No,Mailed check,18.4,1714.29,0
+Female,No,No,No,0,No,No phone service,DSL,No,No,Yes,Yes,No,No,Month-to-month,No,Bank transfer (automatic),40.62,8684.8,0
+Female,No,Yes,No,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),118.75,8684.8,0
+Female,No,No,No,9,No,No,Fiber optic,Yes,No,No,No,No,No,Month-to-month,No,Electronic check,72.09,0.0,1
+Female,No,Yes,Yes,72,Yes,No,DSL,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),94.03,2394.76,0
+Male,Yes,No,No,72,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,No,Mailed check,49.1,3690.26,0
+Male,No,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Credit card (automatic),85.16,8684.8,0
+Male,No,No,No,10,Yes,No,No,No internet service,No internet service,Yes,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,0.0,0
+Female,No,Yes,No,13,No,Yes,DSL,Yes,Yes,Yes,Yes,Yes,No,Two year,Yes,Credit card (automatic),98.13,8684.8,0
+Male,No,No,No,67,No,No,DSL,No,No,No,No,Yes,No,Two year,No,Mailed check,95.13,3486.94,0
+Male,No,No,No,5,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,18.4,1006.9,1
+Female,No,Yes,No,70,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),118.75,8684.8,0
+Female,Yes,No,No,6,No,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,77.04,0.0,1
+Male,No,No,No,63,No,No,DSL,No,No,Yes,No,No,No,Month-to-month,No,Mailed check,77.07,681.46,1
+Male,Yes,No,No,4,No,No,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Mailed check,84.74,0.0,1
+Female,No,No,No,4,Yes,No,DSL,No,No,No,No,No,No internet service,Month-to-month,Yes,Mailed check,29.77,1093.54,1
+Female,No,Yes,No,0,Yes,No,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Mailed check,81.25,397.52,1
+Female,Yes,Yes,No,72,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,One year,No,Bank transfer (automatic),118.75,8545.07,1
+Female,Yes,Yes,No,52,Yes,Yes,DSL,Yes,Yes,No,No,Yes,No,One year,No,Bank transfer (automatic),118.75,2296.85,0
+Male,No,Yes,No,72,Yes,No,No,No internet service,No internet service,Yes,No,No internet service,No,One year,No,Credit card (automatic),32.53,1265.41,0
+Male,No,No,No,5,No,No phone service,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,61.83,0.0,1
+Female,Yes,Yes,No,0,No,Yes,DSL,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),68.74,8684.8,0
+Female,No,Yes,No,7,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,2485.69,0
+Female,No,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),107.99,8684.8,0
+Male,No,No,No,12,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,57.4,574.85,1
+Female,No,No,No,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),18.4,2213.24,1
+Female,Yes,Yes,No,72,Yes,No phone service,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),118.75,8684.8,0
+Female,No,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,No,Two year,Yes,Bank transfer (automatic),93.24,762.41,0
+Female,Yes,Yes,Yes,68,Yes,Yes,DSL,No,No,Yes,No,No,Yes,Two year,No,Bank transfer (automatic),64.73,5789.07,0
+Female,No,Yes,No,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),118.75,5636.02,0
+Female,No,No,No,9,Yes,No,DSL,No,No,No,No,No,Yes,Month-to-month,No,Mailed check,55.08,1018.4,1
+Female,Yes,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),118.75,8684.33,0
+Male,No,No,No,0,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,48.65,0.0,0
+Male,No,No,No,41,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,No,Electronic check,84.15,4088.76,1
+Male,Yes,Yes,Yes,72,Yes,Yes,DSL,No,Yes,Yes,No,Yes,Yes,Two year,No,Credit card (automatic),118.75,8684.8,0
+Female,No,Yes,No,72,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),118.34,8684.8,0
+Female,No,Yes,Yes,72,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Yes,Two year,No,Bank transfer (automatic),105.71,8684.8,0
+Male,No,No,No,0,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,18.4,1240.86,0
+Female,Yes,Yes,No,72,No,No phone service,DSL,No,No,No,Yes,No,No,Month-to-month,No,Mailed check,84.0,1898.9,0
+Female,No,Yes,Yes,68,Yes,Yes,DSL,Yes,Yes,No internet service,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),86.52,1962.62,0
+Female,Yes,Yes,Yes,69,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),106.88,2008.41,1
+Female,No,Yes,Yes,71,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),105.45,8684.8,0
+Female,No,No,No,8,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,18.4,0.0,0
+Male,No,Yes,No,58,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),28.65,0.0,0
+Female,No,No,Yes,66,Yes,No phone service,No,Yes,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,18.4,577.11,0
+Male,Yes,No,No,26,Yes,No phone service,DSL,No,No,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),118.75,0.0,1
+Female,No,No,No,11,Yes,No,DSL,No,No,Yes,No,Yes,No,Month-to-month,No,Bank transfer (automatic),89.57,948.04,1
+Male,No,No,No,10,No,No,DSL,No,No,Yes,No,No,No,Month-to-month,No,Electronic check,78.87,0.0,1
+Male,No,No,No,5,Yes,No phone service,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,82.88,560.18,1
+Female,No,No,No,3,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Credit card (automatic),35.2,415.49,1
+Male,No,No,No,72,Yes,No phone service,DSL,No,Yes,No,Yes,Yes,No,Two year,No,Bank transfer (automatic),79.51,2112.57,0
+Female,No,Yes,No,71,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,18.4,0.0,0
+Female,No,Yes,No,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),19.14,1866.78,0
+Female,No,No,Yes,53,Yes,No phone service,DSL,No,No,No,No,Yes,No,Month-to-month,No,Mailed check,86.73,8684.8,0
+Female,Yes,Yes,No,72,Yes,Yes,DSL,No,Yes,No,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),118.75,1277.72,0
+Male,Yes,No,No,72,Yes,Yes,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,No,Electronic check,113.94,702.32,0
+Female,No,No,No,65,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,One year,No,Electronic check,115.35,0.0,0
+Female,Yes,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Electronic check,74.98,8684.8,0
+Female,Yes,Yes,No,64,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,Yes,Two year,Yes,Electronic check,98.55,2123.48,0
+Female,No,Yes,Yes,72,No,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),117.97,7196.61,0
+Male,No,Yes,Yes,15,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),18.4,833.82,0
+Female,No,No,No,8,Yes,No phone service,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,18.4,1719.5,0
+Female,No,No,No,59,Yes,Yes,Fiber optic,No,No,No,No,No,No,Two year,No,Electronic check,18.4,1766.84,1
+Female,No,Yes,No,72,No,No,DSL,No internet service,No,No,No internet service,No,No,Month-to-month,No,Mailed check,67.86,0.0,0
+Male,No,No,No,0,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,59.82,177.89,1
+Male,Yes,Yes,Yes,13,Yes,Yes,DSL,No,Yes,Yes,No,No,No,Two year,Yes,Bank transfer (automatic),111.75,8684.8,0
+Male,Yes,Yes,No,3,Yes,Yes,DSL,Yes,No,Yes,No internet service,Yes,Yes,Month-to-month,Yes,Credit card (automatic),55.12,2147.77,0
+Female,No,Yes,Yes,11,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,20.7,1766.61,0
+Female,Yes,No,No,0,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,18.4,0.0,1
+Female,No,No,No,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),21.13,2092.75,0
+Female,Yes,Yes,No,61,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Mailed check,111.78,2302.57,0
+Female,No,No,No,45,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,1235.91,0
+Male,No,No,No,4,No,No,DSL,No,No,No,No,No,No,Two year,No,Electronic check,59.0,0.0,0
+Male,No,Yes,No,9,Yes,No phone service,DSL,No internet service,Yes,No,No,Yes,No,One year,Yes,Bank transfer (automatic),30.04,686.45,0
+Male,Yes,No,No,10,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,42.48,459.4,1
+Female,No,Yes,No,72,Yes,Yes,Fiber optic,No internet service,No internet service,Yes,Yes,No internet service,No internet service,One year,No,Bank transfer (automatic),74.0,2166.86,0
+Male,No,Yes,Yes,61,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,18.4,2432.45,0
+Female,No,No,No,7,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,67.73,242.52,1
+Male,No,No,No,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),21.75,1064.19,0
+Male,Yes,Yes,Yes,72,No,No,DSL,Yes,No internet service,Yes,Yes,No,Yes,Two year,No,Electronic check,112.08,5574.06,0
+Female,No,No,Yes,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),19.63,1878.39,0
+Male,No,Yes,Yes,9,Yes,No phone service,DSL,No,Yes,No,No,No,Yes,Two year,No,Bank transfer (automatic),93.89,4024.59,0
+Female,No,Yes,No,68,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,23.64,1777.15,0
+Male,Yes,No,No,14,Yes,No phone service,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,57.14,673.34,1
+Male,No,Yes,No,2,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,56.24,992.9,1
+Male,No,No,No,6,Yes,No phone service,DSL,No,No,Yes,Yes,No,No,Two year,No,Credit card (automatic),30.75,7625.78,0
+Female,No,No,No,22,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,61.14,0.0,0
+Male,No,No,No,0,No,No phone service,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,26.4,212.98,1
+Male,No,No,No,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,26.91,0.0,0
+Female,No,Yes,No,8,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,0.0,0
+Male,Yes,Yes,No,72,Yes,No phone service,Fiber optic,No,Yes,Yes,Yes,Yes,No,One year,No,Bank transfer (automatic),116.17,8389.01,0
+Male,No,No,No,67,Yes,No,DSL,No,No,No,No,No,No,One year,No,Mailed check,51.68,844.44,1
+Female,Yes,No,No,72,No,No,DSL,No,No,No,No,Yes,No,Two year,No,Bank transfer (automatic),68.84,1735.47,0
+Male,No,No,No,72,Yes,No,DSL,No,No,No,No,No,No,Two year,No,Electronic check,99.1,0.0,0
+Female,Yes,Yes,Yes,72,Yes,No phone service,Fiber optic,Yes,No,Yes,Yes,No,Yes,Two year,No,Electronic check,84.52,6206.69,0
+Female,No,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),118.75,7213.53,0
+Female,Yes,No,No,5,No,No,DSL,No,No,No,No,No,Yes,Month-to-month,No,Mailed check,62.36,0.0,1
+Female,Yes,Yes,No,43,Yes,No,DSL,No,No,Yes,Yes,No,No,Month-to-month,No,Electronic check,110.85,1465.69,0
+Female,Yes,Yes,No,3,Yes,No,DSL,Yes,Yes,No,No,No,No,Month-to-month,No,Electronic check,67.47,6386.26,0
+Male,No,Yes,Yes,5,Yes,No,No,No,No,No,No,Yes,No,Two year,Yes,Bank transfer (automatic),45.2,1947.06,0
+Female,No,Yes,No,19,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,0.0,0
+Male,Yes,No,Yes,54,No,No phone service,No,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),60.09,2374.79,0
+Male,Yes,Yes,Yes,72,Yes,Yes,No,No internet service,No internet service,No internet service,Yes,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),18.4,2378.11,0
+Female,No,No,No,20,Yes,No phone service,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,50.81,8166.87,1
+Male,Yes,Yes,No,72,Yes,No phone service,DSL,Yes,Yes,Yes,Yes,No,Yes,Two year,Yes,Bank transfer (automatic),118.75,8684.8,0
+Female,No,Yes,No,8,No,No,DSL,No,No,No,No,No,Yes,One year,No,Electronic check,115.95,838.18,1
+Female,No,No,No,14,Yes,No,DSL,No,No,No,No,Yes,No,Month-to-month,No,Electronic check,86.35,213.36,1
+Male,No,Yes,No,5,Yes,No,DSL,No,Yes,No,No,No,No,Two year,No,Mailed check,45.29,2234.96,0
+Male,Yes,No,No,72,Yes,No,DSL,No,No,No,No,Yes,No,Two year,No,Mailed check,84.04,6007.04,0
+Female,No,Yes,No,63,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,68.77,5370.49,0
+Female,No,No,No,72,Yes,No phone service,DSL,No,No,No,No,No,No,One year,No,Credit card (automatic),18.4,539.81,1
+Female,Yes,Yes,No,11,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,No,One year,Yes,Bank transfer (automatic),118.75,8253.12,0
+Female,No,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,No,One year,Yes,Credit card (automatic),74.03,6872.98,0
+Male,No,Yes,Yes,61,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,18.4,0.0,0
+Female,Yes,Yes,No,9,Yes,Yes,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Mailed check,111.85,0.0,1
+Female,No,Yes,No,34,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),18.4,1429.06,0
+Female,Yes,Yes,No,4,Yes,No,No,No internet service,Yes,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),18.4,1659.05,0
+Male,No,Yes,Yes,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,19.54,2025.13,0
+Female,Yes,Yes,No,64,No,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),118.75,3371.59,1
+Male,Yes,Yes,No,6,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,One year,Yes,Electronic check,56.23,3790.19,1
+Male,No,No,No,5,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,78.61,0.0,1
+Female,No,No,No,51,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,No,Electronic check,18.4,393.28,1
+Female,No,No,No,26,Yes,Yes,Fiber optic,No internet service,No internet service,No internet service,No,No internet service,No,Month-to-month,No,Mailed check,18.4,1494.49,0
+Female,No,Yes,No,61,No,No,DSL,No,Yes,No,Yes,No,No,One year,No,Electronic check,23.52,263.51,0
+Female,Yes,No,No,20,No,No phone service,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Credit card (automatic),111.45,0.0,1
+Female,No,No,No,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,0.0,0
+Female,No,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Credit card (automatic),118.75,8684.8,0
+Female,No,Yes,No,72,Yes,No,No,No internet service,No,No internet service,No,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),31.45,646.51,0
+Female,No,Yes,No,53,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,18.4,307.09,0
+Male,No,Yes,No,72,Yes,Yes,DSL,Yes,No,Yes,Yes,No,No,Month-to-month,No,Mailed check,86.02,6528.84,0
+Female,No,No,No,0,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,0.0,1
+Female,No,Yes,No,72,No,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Electronic check,118.75,5220.28,0
+Female,Yes,No,No,6,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,18.4,0.0,1
+Female,No,Yes,No,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),23.26,0.0,0
+Female,Yes,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),118.75,8313.16,0
+Female,No,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,No,Two year,Yes,Electronic check,118.75,8684.8,0
+Female,No,Yes,No,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Bank transfer (automatic),97.92,2410.81,0
+Female,No,No,No,3,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,105.23,2644.24,1
+Female,Yes,No,No,1,No,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,62.19,214.04,1
+Male,No,No,No,7,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,55.91,0.0,1
+Female,Yes,Yes,No,72,No,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,No,Bank transfer (automatic),106.4,1671.94,0
+Female,No,No,No,50,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,85.87,4360.7,1
+Male,No,No,No,10,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Credit card (automatic),18.4,6487.62,1
+Female,No,No,No,9,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,38.67,1192.93,1
+Female,No,Yes,No,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,25.25,545.59,0
+Female,No,Yes,No,72,Yes,No,No,No internet service,Yes,Yes,No internet service,No internet service,Yes,Two year,Yes,Bank transfer (automatic),26.03,2125.17,0
+Female,No,Yes,Yes,72,Yes,No phone service,DSL,No,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,118.75,580.52,0
+Female,No,Yes,No,0,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,18.4,0.0,0
+Female,No,Yes,No,36,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),27.59,2455.91,0
+Female,No,Yes,No,11,Yes,No,No,No internet service,No,No,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),18.4,2129.14,0
+Female,No,No,No,0,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,No,Electronic check,18.4,0.0,1
+Female,Yes,Yes,No,55,No,Yes,DSL,Yes,Yes,No,No,Yes,No,Two year,No,Electronic check,118.75,463.5,1
+Female,No,No,Yes,62,Yes,No,DSL,No internet service,No internet service,No internet service,No internet service,No internet service,No,Month-to-month,No,Mailed check,71.33,0.0,0
+Male,No,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,No internet service,Yes,Yes,Yes,One year,No,Credit card (automatic),30.51,466.85,0
+Female,No,No,No,72,Yes,Yes,DSL,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),86.25,6843.38,0
+Female,No,Yes,Yes,10,No,No phone service,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,89.29,1006.84,0
+Female,Yes,No,No,2,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,39.05,747.49,1
+Female,No,No,No,72,Yes,No,Fiber optic,No,No internet service,No,No,No,No,Month-to-month,No,Bank transfer (automatic),37.75,1090.0,0
+Female,No,Yes,Yes,44,Yes,No,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),73.95,4153.84,1
+Female,No,No,No,11,Yes,No,DSL,No,Yes,No,Yes,Yes,No internet service,Two year,Yes,Mailed check,78.42,3932.96,0
+Male,No,No,No,60,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,No,Credit card (automatic),82.81,266.7,0
+Male,No,Yes,Yes,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),26.21,2492.93,0
+Male,No,No,No,12,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),39.85,1207.38,0
+Male,No,No,No,25,No,No,DSL,Yes,No,Yes,Yes,No,No,Month-to-month,No,Mailed check,87.68,2070.34,0
+Female,No,Yes,No,53,No,No,DSL,Yes,Yes,No,Yes,Yes,Yes,One year,Yes,Credit card (automatic),93.91,2300.63,0
+Female,No,No,No,9,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,79.57,1117.67,0
+Female,No,No,No,0,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,18.4,0.0,0
+Female,Yes,No,No,11,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),104.29,4824.48,1
+Male,Yes,Yes,No,72,No,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Electronic check,103.33,8684.8,0
+Male,No,No,No,8,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,18.4,295.13,0
+Female,No,Yes,Yes,10,Yes,Yes,DSL,Yes,Yes,Yes,No,No,No,Month-to-month,No,Electronic check,102.22,8184.93,0
+Female,No,No,Yes,66,Yes,No,Fiber optic,No,Yes,Yes,Yes,No internet service,No,Month-to-month,No,Bank transfer (automatic),47.31,1798.28,1
+Male,No,No,No,14,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,21.08,334.95,1
+Female,No,Yes,Yes,53,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),23.04,2177.62,0
+Male,No,Yes,No,24,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),20.42,222.82,0
+Female,No,Yes,No,71,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,No internet service,One year,No,Mailed check,111.28,6362.77,0
+Male,No,No,Yes,0,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Mailed check,88.59,0.0,1
+Male,No,Yes,Yes,50,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,18.4,1004.27,0
+Female,No,Yes,No,0,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,18.4,567.96,0
+Female,No,Yes,No,1,Yes,No,DSL,No,No internet service,No internet service,No,No internet service,No,Month-to-month,No,Mailed check,39.62,2070.22,0
+Female,No,No,Yes,46,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No,No internet service,Month-to-month,No,Credit card (automatic),23.1,1507.68,0
+Female,No,No,No,0,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,54.63,0.0,0
+Female,No,Yes,No,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),22.5,1554.17,0
+Female,Yes,No,No,72,Yes,Yes,DSL,No,Yes,Yes,Yes,No,No,Two year,Yes,Electronic check,105.18,8684.8,0
+Male,No,Yes,No,10,No,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,102.55,0.0,1
+Female,No,Yes,Yes,61,Yes,No,No,No internet service,Yes,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,18.4,721.27,0
+Female,No,No,Yes,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,25.08,124.32,0
+Female,No,Yes,Yes,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),27.62,2102.03,0
+Male,No,No,No,66,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,53.9,3787.94,1
+Female,No,Yes,Yes,70,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),30.21,791.01,0
+Female,Yes,No,No,8,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Mailed check,57.71,168.19,1
+Female,No,No,No,21,No,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,56.06,0.0,1
+Male,Yes,Yes,No,72,No,No,DSL,Yes,No,Yes,No,Yes,No,Two year,Yes,Credit card (automatic),116.52,2204.33,0
+Male,No,Yes,Yes,22,No,No,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,No,Electronic check,84.02,855.6,0
+Male,No,Yes,Yes,72,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),103.92,8684.8,0
+Male,Yes,Yes,No,72,No,No,DSL,No,No,Yes,Yes,Yes,No,One year,Yes,Bank transfer (automatic),75.79,1542.22,1
+Female,No,Yes,Yes,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),29.28,2316.54,0
+Female,Yes,No,No,72,Yes,Yes,DSL,No,No,No,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),118.75,7028.49,1
+Female,No,Yes,Yes,52,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),24.69,3526.49,0
+Female,No,Yes,No,72,No,No,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,116.56,2198.07,1
+Female,No,Yes,No,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Bank transfer (automatic),118.75,6307.0,0
+Female,No,No,No,0,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),68.83,1174.87,0
+Female,Yes,Yes,No,72,Yes,No,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Mailed check,101.37,1830.76,0
+Female,Yes,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),118.75,8684.8,0
+Female,No,Yes,No,25,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,Two year,Yes,Mailed check,46.01,1493.06,0
+Male,No,No,No,68,Yes,Yes,No,No,No internet service,Yes,No,No internet service,No,One year,Yes,Mailed check,23.96,0.0,1
+Female,No,Yes,No,69,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),27.98,301.94,0
+Female,No,Yes,Yes,72,Yes,No,DSL,No,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),33.82,4339.66,0
+Female,Yes,Yes,No,13,Yes,Yes,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Credit card (automatic),77.08,3708.92,0
+Female,No,No,No,45,Yes,No,DSL,Yes,No internet service,No,No internet service,No internet service,No internet service,One year,No,Mailed check,18.4,690.5,0
+Female,No,No,No,0,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No,No,Month-to-month,No,Mailed check,18.4,0.0,0
+Female,No,No,No,72,No,Yes,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,118.75,1452.75,1
+Male,No,No,No,72,Yes,No,DSL,No internet service,No internet service,No,Yes,No internet service,No,One year,Yes,Bank transfer (automatic),19.77,1276.85,0
+Male,No,Yes,Yes,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),24.16,1713.1,0
+Female,No,Yes,No,72,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,No,Month-to-month,No,Electronic check,112.41,7041.23,0
+Female,No,Yes,Yes,42,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Credit card (automatic),103.51,8684.8,0
+Female,No,Yes,No,66,Yes,Yes,DSL,Yes,Yes,No,Yes,No,Yes,One year,Yes,Credit card (automatic),85.45,2882.97,0
+Female,Yes,No,No,22,No,Yes,DSL,No,Yes,No,No,Yes,Yes,Two year,Yes,Mailed check,118.75,2411.6,1
+Female,No,Yes,No,72,Yes,No,DSL,No,Yes,Yes,No internet service,No,Yes,Two year,No,Credit card (automatic),93.38,7485.44,0
+Male,No,Yes,Yes,11,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,23.48,1682.26,0
+Female,Yes,No,Yes,61,No,No phone service,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,No,Electronic check,86.72,3417.48,0
+Female,No,Yes,Yes,72,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),25.6,2279.25,0
+Male,Yes,Yes,No,72,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,No,Two year,No,Bank transfer (automatic),112.11,8684.8,0
+Male,No,No,No,10,No,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,54.32,4127.54,1
+Female,No,Yes,No,47,Yes,No,DSL,No,No,No,No,No,No,One year,No,Bank transfer (automatic),76.74,2269.68,1
+Male,No,No,No,0,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,No,Two year,Yes,Mailed check,58.32,859.82,0
+Male,No,Yes,No,50,Yes,No,DSL,Yes,No,No,No,Yes,No,Month-to-month,No,Electronic check,78.52,2186.42,0
+Female,No,Yes,No,21,Yes,No,DSL,No,No,Yes,No,Yes,No,Month-to-month,No,Credit card (automatic),21.64,1516.08,0
+Male,Yes,No,No,7,Yes,No,DSL,No,Yes,No,No,Yes,No,Two year,No,Electronic check,46.08,2433.99,1
+Male,No,No,No,70,Yes,Yes,DSL,No,Yes,Yes,No,Yes,No internet service,One year,No,Credit card (automatic),48.45,1454.15,0
+Female,No,Yes,No,37,No,Yes,Fiber optic,No,Yes,No,No internet service,No,No,Month-to-month,No,Mailed check,48.97,1486.04,0
+Male,No,Yes,No,5,Yes,Yes,Fiber optic,No,No,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic),112.03,0.0,1
+Male,No,No,No,63,No,No,DSL,Yes,No,No,No,Yes,No,Month-to-month,No,Mailed check,79.25,2416.44,1
+Female,No,Yes,No,0,No,No phone service,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,50.98,887.25,1
+Female,Yes,Yes,No,72,Yes,Yes,DSL,No,Yes,No,No,Yes,Yes,Two year,No,Electronic check,99.71,4522.14,0
+Male,No,No,No,0,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,18.4,1493.48,1
+Female,No,Yes,No,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),20.55,447.43,0
+Female,No,No,No,7,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,36.89,519.85,1
+Female,No,No,No,11,Yes,No phone service,Fiber optic,No,No,No,No,No,No,One year,No,Electronic check,80.69,0.0,1
+Female,No,Yes,No,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),28.29,697.22,0
+Female,No,No,No,50,No,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),22.55,1930.95,0
+Female,No,No,No,11,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,30.52,537.49,0
+Male,Yes,Yes,Yes,72,No,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,No,One year,No,Credit card (automatic),28.06,7187.63,1
+Male,No,Yes,Yes,7,Yes,No,No,No internet service,No,Yes,No internet service,No internet service,No,Month-to-month,No,Bank transfer (automatic),67.62,235.67,0
+Female,Yes,Yes,Yes,72,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),64.16,8684.8,0
+Female,No,Yes,No,0,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),37.0,6058.54,0
+Male,No,Yes,Yes,64,Yes,Yes,Fiber optic,No internet service,No internet service,No internet service,Yes,No,No,Month-to-month,No,Bank transfer (automatic),78.49,2076.88,0
+Female,Yes,Yes,Yes,37,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),85.7,8684.8,0
+Female,Yes,Yes,No,65,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),118.75,7295.56,0
+Female,No,Yes,No,0,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),78.17,1228.25,1
+Female,No,No,No,7,Yes,No,No,No internet service,No internet service,No,No,No,No,Month-to-month,No,Mailed check,51.22,721.43,0
+Female,No,No,No,2,Yes,No,No,No,No internet service,No internet service,No,No,No,Month-to-month,No,Credit card (automatic),18.4,349.44,0
+Female,No,Yes,No,9,Yes,No,DSL,Yes,Yes,Yes,Yes,No,Yes,Two year,No,Credit card (automatic),69.28,1051.83,0
+Female,Yes,Yes,Yes,72,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,No,One year,No,Credit card (automatic),103.47,8684.8,0
+Male,Yes,No,No,0,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Electronic check,66.19,40.24,1
+Female,No,Yes,Yes,58,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,26.96,2550.58,0
+Female,Yes,No,No,17,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Credit card (automatic),80.18,1000.09,1
+Female,No,No,No,6,Yes,No,DSL,No,No,No,No,No,No,One year,No,Electronic check,53.46,997.25,0
+Male,Yes,No,No,69,No,No,DSL,No,No,No,No,No,No,One year,No,Electronic check,103.29,0.0,0
+Female,Yes,No,No,0,No,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,35.83,1544.94,1
+Female,No,Yes,Yes,61,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),18.4,453.47,0
+Male,No,Yes,No,58,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,No internet service,Two year,Yes,Bank transfer (automatic),105.95,1605.03,0
+Male,No,No,No,8,No,No,DSL,Yes,No,Yes,No,No,No,Two year,No,Mailed check,67.1,8028.36,1
+Female,No,Yes,No,67,Yes,No,DSL,Yes,Yes,No,Yes,No,Yes,One year,No,Electronic check,55.09,2836.06,1
+Female,No,Yes,Yes,60,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic),116.37,799.84,0
+Female,Yes,No,No,0,No,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,97.6,0.0,1
+Female,No,Yes,No,72,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),99.54,8343.22,0
+Male,No,Yes,Yes,68,Yes,No,DSL,No,No,No,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,46.53,558.31,1
+Male,Yes,Yes,No,58,No,Yes,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,106.18,5484.02,1
+Female,No,No,No,1,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,74.76,8684.8,1
+Female,No,Yes,Yes,29,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,18.4,1403.28,0
+Male,No,Yes,No,69,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,118.75,3423.38,1
+Female,No,No,No,23,No,No phone service,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Mailed check,53.83,0.0,0
+Female,Yes,Yes,No,10,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,106.87,3636.53,1
+Female,No,Yes,No,72,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,One year,No,Bank transfer (automatic),118.75,8593.21,0

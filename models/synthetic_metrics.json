@@ -1,0 +1,25 @@
+{
+  "sdv_overall_quality": 0.8472,
+  "sdv_properties": {
+    "Column Shapes": 0.895,
+    "Column Pair Trends": 0.7993
+  },
+  "synthetic_churn_rate": 0.3337,
+  "real_churn_rate": 0.2654,
+  "model_on_synthetic_test": {
+    "accuracy": 0.7921,
+    "precision": 0.6349,
+    "recall": 0.8174,
+    "f1": 0.7147,
+    "roc_auc": 0.8747,
+    "mcc": 0.5661
+  },
+  "model_on_real_test": {
+    "accuracy": 0.7012,
+    "precision": 0.4633,
+    "recall": 0.7941,
+    "f1": 0.5852,
+    "roc_auc": 0.795,
+    "mcc": 0.4095
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "n_real_customers": 20,
+  "n_synth_customers": 20,
+  "baseline_kl": 3.9474,
+  "optimized_kl": 1.1266,
+  "kl_reduction_pct": 71.46,
+  "optimal_weights_real": {
+    "proximity": 0.0773,
+    "plausibility": 0.0015,
+    "sparsity": 0.1141,
+    "diversity": 0.8071
+  },
+  "optimal_weights_synth": {
+    "proximity": 0.2995,
+    "plausibility": 0.312,
+    "sparsity": 0.0012,
+    "diversity": 0.3873
+  },
+  "kendall_tau_real": {
+    "DiCE-Random": 0.2383,
+    "DiCE-Genetic": 0.5155,
+    "Growing-Spheres": 0.2711,
+    "top_5_equal": 0.3029,
+    "top_5_sparsity": 0.2586,
+    "top_5_kl_opt": 0.4716
+  },
+  "kendall_tau_synth": {
+    "DiCE-Random": 0.4238,
+    "DiCE-Genetic": 0.3214,
+    "Growing-Spheres": 0.0,
+    "top_5_equal": 0.4038,
+    "top_5_sparsity": 0.4111,
+    "top_5_kl_opt": 0.4474
+  },
+  "cluster_coherence_corr": 0.7286,
+  "cluster_coherence_pval": 0.0
+}
